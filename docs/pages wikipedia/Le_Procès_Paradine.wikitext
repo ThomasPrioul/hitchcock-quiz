@@ -1,0 +1,107 @@
+{{Infobox Cinéma (film)
+ | titre           = Le Procès Paradine
+ | image           = Gregory Peck-Ann Todd in The Paradine Case.jpg
+ | upright         = 1.2
+ | légende         = [[Gregory Peck]] et [[Ann Todd (actrice britannique)|Ann Todd]].
+ | titre original  = ''{{lang|en|The Paradine Case}}''
+ | réalisation     = [[Alfred Hitchcock]]
+ | scénario        = James Bridie<br />[[Alma Reville]]<br />[[Ben Hecht]]<br />[[David O. Selznick]]
+ | acteur          = [[Gregory Peck]]<br />[[Ann Todd (actrice britannique)|Ann Todd]]<br />[[Charles Laughton]]
+ | production      = 
+ | pays            = {{États-Unis}}
+ | genre           = [[Drame (cinéma)|Film dramatique]]<br />[[Film policier]]<br />[[Film juridique]]<br />[[Thriller (genre)|Thriller]]
+ | durée           = {{unité|110|min}}
+ | année de sortie = 1947
+}}
+'''''Le Procès Paradine''''' (titre original : ''{{lang|en|The Paradine Case}}'') est un [[film de procès]] américain réalisé par [[Alfred Hitchcock]] et sorti en [[1947 au cinéma|1947]].
+
+== Synopsis ==
+L'avocat Anthony Keane ([[Gregory Peck]]) est chargé de la défense de {{Mrs|Paradine|us}} ([[Alida Valli]]), une belle italienne d'origine modeste qui est accusée d'avoir empoisonné son riche mari, aveuglé pendant la guerre. Fasciné par la beauté de sa cliente, il se laisse aisément persuader de son innocence, d'autant plus qu'il ne tarde pas à s'amouracher d'elle, bien que marié lui-même avec une femme présentant toutes les qualités.
+
+Pour démontrer l'innocence de {{Mrs|Paradine|us}}, il cherche à jeter le blâme sur le valet de chambre du défunt, qui était dévoué à son maître. Cet angle d’attaque déclenche une grande alarme de la part de {{Mrs|Paradine|us}} et conduit le valet à un tel désespoir qu’il se suicide. Lorsque la mort du valet est annoncée dans la salle d’audience, {{Mrs|Paradine|us}} se retourne furieusement contre Keane, l’accusant de l’avoir trahie en provoquant le décès de son amant. Privée de son amour et sans raison de rester en vie, elle admet qu’elle a assassiné son mari, ce qui signifie qu’elle sera condamnée à la peine capitale. Quant à Keane, alors que sa carrière d’avocat pénaliste semble avoir pris fin, sa femme lui pardonne et lui témoigne tout son soutien pour relancer cette carrière.
+
+== Fiche technique ==
+[[Fichier:The Paradine Case Poster.jpg|thumb|Affiche du film.]]
+* Titre original : ''{{lang|en|The Paradine Case}}''
+* Titre français : ''Le Procès Paradine''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : [[James Bridie]], [[Alma Reville]], [[David O. Selznick]] et [[Ben Hecht]] (non crédité) d'après un roman de [[Robert Smythe Hichens]]
+* Direction artistique : [[Thomas N. Morahan]]
+* Architecte à la décoration : {{Lien|langue=en|fr=Joseph McMillan Johnson}}
+* Décors : [[Emile Kuri]]
+* Costumes : [[Travis Banton]] et [[Charles Arrico]]<ref>{{Imdb nom|0037280|nom=Charles Arrico}}</ref> (non crédité)
+* Photographie : [[Lee Garmes]]
+* Directeur du son : {{Lien|James G. Stewart}} 
+* Montage : [[Hal C. Kern]] et [[John Faure]]<ref>{{Imdb nom|269183|nom=John Faure}}</ref>
+* Musique : [[Franz Waxman]] et [[Paul Dessau]] (non crédité)
+* Production : [[David O. Selznick]]
+* Sociétés de production : [[Vanguard Films]], [[The Selznick Studio]]
+* Pays de production : {{États-Unis}}
+* Langue originale : [[anglais]]
+* Format : [[Noir et blanc #Cinéma|noir et blanc]] – [[Format 35 mm|35 mm]] – [[Format d'image|1,37:1]] – [[Monophonique|mono]] (Western Electric Recording)
+* [[Genre cinématographique|Genre]] : drame judiciaire
+* Durée : 110 minutes
+* Dates de sortie :
+** [[États-Unis]] : {{date|29|décembre|1947|au cinéma}} (première mondiale à [[Los Angeles]]), {{date|8|janvier|1948|au cinéma}} (première à [[New York]])
+** [[France]] : {{date|21|décembre|1949|au cinéma}}
+* Affiches : [[René Péron]], [[Roger Rojac]] (France)
+
+== Distribution ==
+* [[Gregory Peck]] <small>(VF : [[Marc Valbel]])</small> : Anthony Keane
+* [[Ann Todd (actrice britannique)|Ann Todd]] <small>(VF : [[Claire Guibert]])</small> : Gay Keane
+* [[Charles Laughton]] <small>(VF : [[Raymond Rognoni]])</small> : Lord Thomas Horfield, juge
+* [[Charles Coburn]] <small>(VF : [[Jean Brochard]])</small> : Sir Simon Flaquer
+* [[Ethel Barrymore]] <small>(VF : [[Cécile Didier]])</small> : Lady Sophie Horfield
+* [[Louis Jourdan]] <small>(VF : [[Jacques Beauchey]])</small> : André Latour
+* [[Alida Valli]] <small>(VF : [[Paula Dehelly]])</small> : Maddalena Anna Paradine
+* [[Leo G. Carroll]] <small>(VF : [[René Montis]])</small> : Sir Joseph
+* [[Joan Tetzel]] <small>(VF : [[Marguerite Cassan]])</small> : Judy Flaquer
+* [[Isobel Elsom]] : L'aubergiste
+; Acteurs non crédités <small>(par ordre alphabétique)</small>
+* [[John Goldsworthy]] <small>(VF : [[Jean Brunel]])</small>: Le sténographe au procès
+* [[Colin-Keith Johnston]] <small>(VF : [[Lucien Bryonne]])</small> : L'inspecteur Ambrose
+* [[Phyllis Morris]] <small>(VF : [[Héléna Manson]])</small>: Madame Carr
+
+== Production ==
+''Le Procès Paradine'' est le dernier film tourné par Hitchcock pour le producteur [[David O. Selznick]], à l'origine du projet. L'attachement de Selznick pour l'adaptation du roman de [[Robert Smythe Hichens]] remonte au début des années 1930. Il est à la mesure du désengagement du réalisateur dont l'attention se porte déjà alors sur le premier projet de la société de production ''Transatlantic Pictures''<ref>Film qui devait être ''[[Les Amants du Capricorne]]'' mais sera finalement ''[[La Corde]]'' du fait de la non disponibilité d'[[Ingrid Bergman]].</ref> qu'il vient de monter avec {{Lien|langue=en|trad=Sidney Bernstein, Baron Bernstein|fr=Sidney Bernstein, Baron Bernstein|texte=Sidney Bernstein}}.
+
+De fait les interventions de Selznick dépassent définitivement le cadre des interférences puisqu'il réécrira avant et pendant le tournage le scénario et remontera largement le film en gommant de nombreuses intentions du réalisateur (travellings intrusifs, regards caméra)<ref>Le montage provisoire du film effectué par le réalisateur portait sa durée vers les trois heures. Les éléments écartés par Selznick qui en ramena la durée à 125 minutes sont considérés comme définitivement perdus à la suite d'une inondation, même si deux scènes sans piste son ont été redécouvertes récemment{{refnec}}</ref>. Hitchcock n'a bien sûr pas non plus la main sur la distribution, pour laquelle il avait envisagé [[Laurence Olivier]] (Anthony Keane), [[Greta Garbo]] (Anna Paradine) et [[Robert Newton]] (André Latour). Il en profite néanmoins comme toujours pour tester de nouveaux modes de narration et de réalisation. Dans le cas présent, il expérimente, pour la partie « procès », la prise de vue à caméras multiples (quatre en l'occurrence), technique qui s'imposera par la suite à la télévision pour des raisons économiques, mais dont l'ambition était aussi alors de fluidifier les prises de vue (non contraintes directement par le montage) et permettre ainsi aux acteurs portés par la continuité de mieux déployer leur jeu.
+
+Un des plans les plus remarquables est le mouvement circulaire qui accompagne l'entrée d'André Latour au tribunal, dans le dos d'Anna. Cet effet surréaliste matérialisant la perception claire qu'Anna a de la présence d'André (dont elle suit virtuellement les mouvements de dos) fut obtenu en filmant l'actrice placée sur un tabouret mis en rotation devant une transparence. On retient aussi les mouvements circulaires sur le visage d'Anna, ceux d'une caméra qui scrute pour le spectateur un visage, en révélant toutes ses dimensions à défaut de ses secrets.
+
+== Nominations ==
+
+* Nomination à l'[[Oscar de la meilleure actrice dans un second rôle]] en [[20e cérémonie des Oscars|1948]] pour [[Ethel Barrymore]] 
+
+== À noter ==
+* Si l'utilisation des ''[[matte painting]]s'' est importante comme de coutume dans les productions Selznick, le tribunal est un décor bien réel qui reproduit jusqu'au plafond le ''[[Old Bailey]]'' de [[Londres]].
+* [[Caméo]] de Hitchcock : il quitte un train un violoncelle à la main.
+* Le film est ressorti en salles à Paris, le {{date|9 août 1967}}, distribué par Athos Films, sous le titre L''e Mystère de l'Affaire Paradine.'' 
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Liens}}
+* {{en}} [http://www.tcm.com/tcmdb/title/86212/The-Paradine-Case/ ''The Paradine Case''] sur ''TCM.com''
+* [http://www.rayonpolar.com/Films/hitchcock_affiche.php?numero=38 Ébauche d'analyse] sur ''Rayon polar.com''
+* {{en}} [https://web.archive.org/web/20040117232025/http://members.aol.com/vistavsion/paradinecase.html ''Writing with Hitchcock''], script d'une séquence coupée
+
+{{Palette|Alfred Hitchcock}}
+
+{{Portail|cinéma américain|années 1940}}
+
+{{DEFAULTSORT:Procès Paradine, Le}}
+[[Catégorie:Film américain sorti en 1947]]
+[[Catégorie:Film dramatique américain]]
+[[Catégorie:Film policier américain]]
+[[Catégorie:Thriller (film) américain]]
+[[Catégorie:Film de procès américain]]
+[[Catégorie:Film américain en noir et blanc]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film avec une musique composée par Franz Waxman]]
+[[Catégorie:Film avec une musique composée par Paul Dessau]]
+[[Catégorie:Film produit par David O. Selznick]]
+[[Catégorie:Film tourné en Cumbria]]
+[[Catégorie:Adaptation d'un roman britannique au cinéma]]
+[[Catégorie:Film en anglais]]

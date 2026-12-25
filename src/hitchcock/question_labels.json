@@ -1,0 +1,42 @@
+{
+  "vo": {
+    "category": "Titres",
+    "question": "Quel est le titre original de « {title} » ?",
+    "explanation": "« {title} » est sorti en anglais sous le titre « {original} »."
+  },
+  "fr": {
+    "category": "Titres",
+    "question": "Sous quel titre français connaît-on « {original} » ?",
+    "explanation": "Le titre français de « {original} » est « {title} »."
+  },
+  "annee": {
+    "category": "Années de sortie",
+    "question": "En quelle année « {title} » est-il sorti pour la première fois ?",
+    "explanation": "La première sortie de « {title} » date de {answer}."
+  },
+  "acteurs": {
+    "category": "Distribution",
+    "question": "Qui joue le rôle principal dans « {title} » ?",
+    "explanation": "{answer} joue le rôle principal dans « {title} »."
+  },
+  "acteurs_secondaires": {
+    "category": "Distribution",
+    "question": "Quel autre interprète apparaît dans la distribution de « {title} » ?",
+    "explanation": "{answer} apparaît également dans la distribution de « {title} »."
+  },
+  "acteurs_recurrents_nombre": {
+    "category": "Distribution",
+    "question": "Dans combien de films d’Alfred Hitchcock {actor} apparaît-il ?",
+    "explanation": "{actor} apparaît dans {answer} films d’Alfred Hitchcock."
+  },
+  "acteurs_recurrents_films": {
+    "category": "Distribution",
+    "question": "Dans quel autre film d’Alfred Hitchcock {actor} apparaît-il ?",
+    "explanation": "{actor} apparaît aussi dans « {answer} »."
+  },
+  "genres": {
+    "category": "Genres",
+    "question": "Quel est le genre cinématographique de « {title} » ?",
+    "explanation": "Le genre cinématographique de « {title} » est « {answer} »."
+  }
+}

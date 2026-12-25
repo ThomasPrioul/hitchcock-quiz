@@ -1,0 +1,8 @@
+{
+  "id": "hitchcock",
+  "lang": "fr",
+  "icon": {"src": "placeholder.svg", "sizes": "any", "type": "image/svg+xml"},
+  "theme_color": {"light": "#ffffff", "dark": "#181818"},
+  "binary_choices": ["Vrai", "Faux"],
+  "credits": "credits.md"
+}

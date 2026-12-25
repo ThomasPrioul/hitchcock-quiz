@@ -1,0 +1,132 @@
+{{Voir homonymes|L'Étau}}
+{{Infobox Cinéma (film)
+| titre           = L'Étau
+| image           = Frederick Stafford Topaz trailer 1969 01.png
+| upright         = 1.33
+| légende         = [[Frederick Stafford]] dans une scène du film
+| titre québécois = 
+| titre original  = Topaz
+| réalisation     = [[Alfred Hitchcock]]
+| scénario        = '''Roman :'''<br />[[Leon Uris]]<br />'''adaptation :'''<br />[[Samuel A. Taylor]]
+| acteur          = [[Frederick Stafford]]<br />[[Dany Robin]]<br />[[Claude Jade]]<br />[[Michel Subor]]<br />[[John Forsythe]]<br />[[Karin Dor]]<br />[[John Vernon]]<br />[[Michel Piccoli]]<br />[[Philippe Noiret]]<br />[[Roscoe Lee Browne]]
+| production      = <!-- Principale(s) société(s) de production -->
+| pays            = {{États-Unis}}
+| genre           = [[Film d'espionnage|Espionnage]], [[thriller (genre)|thriller]]
+| durée           = {{nombre|121|minutes}}
+| année de sortie = 1969
+}}
+[[File:Topaz (1969) trailer.webm|thumb|thumbtime=20|Bande-annonce.]]
+'''''L’Étau''''' (''Topaz'') est un [[film d'espionnage]] [[cinéma américain|américain]] réalisé par [[Alfred Hitchcock]], sorti en [[1969 au cinéma|1969]].
+
+Les personnages sont notamment joués par [[Frederick Stafford]], [[Dany Robin]], [[Claude Jade]], [[Michel Subor]], [[Michel Piccoli]] et [[Philippe Noiret]].
+
+Le film est adapté du roman de [[Leon Uris]], ''[[Topaz]]'', qui est à son tour librement inspiré de la véritable affaire Saphir de [[1962]]<ref>[http://www.time.com/time/magazine/article/0,9171,838289,00.html {{en}}{{langue|en|''France: The Sapphire Affair''}}], {{langue|en|''Friday, Apr. 26, 1968''}}, {{langue|en|Time magazine}}.</ref>, qui se nomme aussi l'[[affaire Martel]].
+
+== Synopsis ==
+Au [[Danemark]] en 1962, des agents américains organisent l’évasion d’un haut fonctionnaire soviétique, de son épouse et de sa fille. Les Américains veulent obtenir des renseignements sur les activités des Soviétiques à Cuba et apprennent que l'Union soviétique a l'intention d'y livrer des missiles (cela arriva effectivement lors de la [[crise des missiles de Cuba]]).
+
+Nordstrom (John Forsythe), un agent de la [[CIA]], retrouve son collègue français, André Devereaux (Frederick Stafford), qui est accompagné de son épouse, Nicole (Dany Robin), de sa fille, Michèle (Claude Jade) et de son gendre, François Picard (Michel Subor), qui sont en voyage de noces. La rencontre familiale à New York est bloquée par l'action d'André et d'un Martiniquais (Roscoe Lee Browne) à l'hôtel, où sont descendus les [[relations entre Cuba et les États-Unis|diplomates cubains]] qui venaient assister à une session de l'[[ONU]].
+
+Nicole reproche à son mari d'avoir une maîtresse cubaine, Juanita (Karin Dor), qu'il retrouvera à [[La Havane]]. Elle est la maîtresse de Rico Parra (John Vernon), collaborateur de [[Fidel Castro]], qui finit par démasquer et tuer Juanita. À son retour, André apprend que certains Français font partie de l'organisation pro-soviétique « Opale » (« Topaz » dans la version originale). Leur chef est surnommé « Colombine », et l'économiste Henri Jarré (Philippe Noiret) en ferait partie.
+
+À son retour à Paris, André est invité à un cocktail chez Jacques Granville (Michel Piccoli), ancien camarade dans la [[Résistance française|Résistance]]. André demande à son gendre François d'interroger Jarré. Inquiets de n'avoir plus de nouvelles de François, André et sa fille Michèle se rendent chez Jarré. Ils y trouvent le cadavre de ce dernier, qui s'est apparemment suicidé.
+
+François réapparaît alors. Il avait été enlevé, mais a pu échapper à ses kidnappeurs et rapporte un renseignement crucial : un numéro de téléphone qu'il a entendu pendant sa captivité. Nicole reconnaît ce numéro de téléphone comme étant celui de Granville, et avoue que ce dernier était son amant. « Colombine » , c'était donc lui. Apprenant peu après qu'il est démasqué, Granville se suicide.
+
+== Fiche technique ==
+* Titre : ''L’Étau''
+* Titre original : ''Topaz''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : [[Samuel A. Taylor]] et [[Leon Uris]]
+* Musique : [[Maurice Jarre]]
+* Direction de la photographie : [[Jack Hildyard]]
+* Montage : [[William H. Ziegler]]
+* Décors : [[Henry Bumstead]]
+* Costumes : [[Edith Head]]
+* Production : Alfred Hitchcock
+* Société de production : [[Universal Pictures]]
+* Pays de production : {{États-Unis}}
+* Langue originale : [[anglais]]
+* Format : couleur ([[Technicolor (procédé)|Technicolor]]) - [[Format d'image|1,33:1]] (tournage {{Lien|Open matte}}) / [[Format d'image|1,85:1]] (sortie en salles) - [[Format 35 mm|35 mm]] - son [[Monophonique|mono]] (Westrex Recording System)
+* Genre : [[Film d'espionnage|Espionnage]] et [[thriller (genre)|thriller]]
+* Durée : {{nombre|121|minutes}}<ref>selon IMDB, 143 minutes pour la version complète mais 121 seulement pour les versions diffusées. Voir ci-dessous.</ref>
+* Certification : tous publics lors de sa sortie
+* Dates de sortie :
+** [[États-Unis]] : {{date|19|décembre|1969|au cinéma}}
+** [[France]] : {{date|13|mars|1970|au cinéma}}
+
+== Distribution ==
+[[Fichier:Topaz wounded Subor Jade Robin.jpg|vignette|[[Claude Jade]], [[Michel Subor]] et [[Dany Robin]] dans une scène du film]]
+[[Fichier:Karin Dor Topaz 1969.png|vignette|[[Karin Dor]] dans une scène du film.]]
+* [[Frederick Stafford]] <small>(VF : [[Jean-Claude Michel]])</small> : André Devereaux
+* [[Dany Robin]] : Nicole Devereaux
+* [[Claude Jade]] <small>(VF : [[Claude Jade|elle-même]])</small> : Michèle Picard
+* [[Michel Subor]] <small>(VF : [[Michel Subor|lui-même]])</small> : François Picard
+* [[Karin Dor]] <small>(VF : [[Évelyne Séléna|Évelyn Séléna]])</small> : Juanita de Cordoba
+* [[John Vernon]] <small>(VF : [[Bachir Touré]])</small> : Rico Parra
+* [[Michel Piccoli]] <small>(VF : [[Michel Piccoli|lui-même]])</small> : Jacques Granville
+* [[Philippe Noiret]] <small>(VF : [[Philippe Noiret|lui-même]])</small> : Henri Jarré
+* [[John Forsythe]] : Michael Nordstrom
+* [[Roscoe Lee Browne]] <small>(VF : [[Albert Augier]])</small> : Philippe Dubois
+* {{lien|langue=sv|trad=Per-Axel Arosenius|fr=Per-Axel Arosenius|texte=Per-Axel Arosenius}} <small>(VF : [[Charles Millot (acteur)|Charles Millot]])</small> : Boris Kuzenov
+* {{lien|langue=sv|trad=Sonja Kolthoff|fr=Sonja Kolthoff|texte=Sonja Kolthoff}} : Olga Kuzenova
+* [[Tina Hedström]] : Tamara Kuzenova
+* [[Edmon Ryan]] : McKittreck
+* [[George Skaff]] <small>(VF : [[Pierre Marteville]])</small> : René D'Arcy
+* [[John Van Dreelen]] : Claude Martin
+* [[Don Randolph]] <small>(VF : [[Jean-Henri Chambois]])</small> : Luis Uribe
+* [[Roberto Contreras]] : Munoz
+* [[Carlos Rivas (acteur)|Carlos Rivas]] <small>(VF : [[Gérard Hernandez]])</small> : Hernandez
+* [[Roger Til]] <small>(VF : [[René Bériard]])</small> : Jean Chabrier
+* [[Sandor Szabo]] : Emile Redon
+* [[Lewis Charles]] <small>(VF : [[Gérard Hernandez]])</small> : Pablo Mendoza
+* [[Anna Navarro]] : Carlotta Mendoza
+* [[John Roper (acteur)|John Roper]] : Thomas
+* [[Lew Brown (acteur)|Lew Brown]] <small>(VF : [[Claude Joseph (comédien)|Claude Joseph]])</small> : Blake, un officiel
+* [[Ann Doran]] : {{Mme|Forsyth}} (non créditée)
+
+== Autour du film ==
+* Un autre film donne une version bien différente de l'affaire [[Anatoli Golitsyne|Golitsyne]] : ''[[Le Serpent (film, 1973)|Le Serpent]]'', d’Henri Verneuil, qui s'inspire du roman ''Le Treizième suicidé'' de [[Pierre Nord]]<ref>{{Ouvrage|langue=fr|auteur1=Genovefa Etienne|nom2=[[Claude Moniquet]]|titre=Histoire de l'espionnage mondial|lieu=Bruxelles/Paris|éditeur=Éditions du Félin|année=2002|pages totales=549|passage=219 (« La CIA et le SDECE règlent leurs comptes au cinéma »).|isbn=2-87415-030-4}}</ref>.
+* Pour éviter la confusion avec la pièce et le film de [[Marcel Pagnol]] (''[[Topaze (Pagnol)|Topaze]]''), ''Topaz'' fut nommé en France ''L'Étau'' ; Topaz est, dans le livre comme dans le film en version originale, le nom de l'organisation secrète en France travaillant pour l'Union soviétique, mais elle devient « Opale » dans la version française du film<ref name="truff">Truffaut. Fr., ''Hitchcock/Truffaut. ''(1983). Éditions Gallimard.</ref>.
+* Apparition d'Hitchcock : à la {{27e|minute}}, poussé dans une chaise roulante à l'aéroport, il se lève, salue un homme et part. 
+* Le personnage Henri Jarré marche avec une béquille puisque l'acteur [[Philippe Noiret]] s'était cassé une jambe quelques semaines avant de commencer à tourner<ref>''Philippe Noiret'', Dominique Maillet, p.119, éditions Henri Veyrier, 1989</ref>. Selon sa fille, à l’émission « Café Picouly » du vendredi {{date-|1 octobre 2010}}, il aurait eu un accident de cheval et se serait trouvé pris sous l'animal, et Hitchcock aurait attendu qu'il puisse se déplacer avec une canne pour commencer le tournage, plutôt que d'engager un autre acteur.
+* Le personnage André Deveraux, interprété par l’acteur autrichien [[Frederick Stafford]], célèbre pour son rôle d’[[OSS 117]], fut inspiré de l’espion français du [[Service de documentation extérieure et de contre-espionnage|SDECE]] [[Philippe Thyraud de Vosjoli]], et le personnage de Jacques Granville fut inspiré par [[Georges Pâques]], ancien directeur de l'[[Institut des hautes études de Défense nationale|IHEDN]] et directeur adjoint du service de presse de l'OTAN depuis 1962. Le premier fit défection aux États-Unis, et le second fut condamné pour avoir livré des secrets de l'OTAN à l'Union soviétique.
+* Curieusement, [[Georges Pâques]] fut libéré de prison quelques semaines après la sortie du film en France. {{référence nécessaire}}
+* Il y eut trois fins successives pour ce film. La première est un duel au pistolet dans le [[stade Charlety]] à Paris, qui était la fin prévue par le scénario, mais la réaction négative du public lors des projections tests poussa Hitchcock à la couper. Une deuxième fin se passe à l'[[aéroport d'Orly]] et montre Granville en train de fuir la France. Pour des raisons peu claires, elle non plus ne fut pas retenue. La troisième fin, assez fugitive, fut choisie lors du montage final<ref>{{Lien web | langue=fr-FR | titre = {{Langue| es |texte=Finales alternativos de "Topaz"}} ({{Langue| en |texte="Topaz" alternative endings}}) | url=https://www.youtube.com/watch?v=25HqG8PUhR8 |consulté le= 2019-12-05 }}</ref>.
+* [[Fidel Castro]] et [[Che Guevara]] apparaissent dans le film lors d'une réunion en plein air grâce à l'insertion de reportages cinématographiques d'actualité.
+
+== Lieu de tournage ==
+* Jacques Granville habite une maison située à l'extrémité ouest de la [[rue de Saint-Simon]], à [[Paris]].
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Autres projets|commons=Category:Topaz (1969 film)}}
+{{Liens}}
+
+{{Palette|Alfred Hitchcock}}
+{{Portail|cinéma américain|guerre froide|années 1960}}
+
+{{CLEDETRI:Etau, L}}
+[[Catégorie:Film américain sorti en 1969]]
+[[Catégorie:Film d'espionnage américain]]
+[[Catégorie:Thriller (film) américain]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film avec une musique composée par Maurice Jarre]]
+[[Catégorie:Adaptation d'un roman américain au cinéma]]
+[[Catégorie:Film se déroulant dans les années 1960]]
+[[Catégorie:Film se déroulant au Danemark]]
+[[Catégorie:Film se déroulant à La Havane]]
+[[Catégorie:Film se déroulant à Paris]]
+[[Catégorie:Film se déroulant aux États-Unis]]
+[[Catégorie:Film se déroulant à New York]]
+[[Catégorie:Film tourné au Danemark]]
+[[Catégorie:Film tourné aux États-Unis]]
+[[Catégorie:Film tourné à New York]]
+[[Catégorie:Film tourné à Paris]]
+[[Catégorie:Film sur la crise des missiles de Cuba]]
+[[Catégorie:Film possédant plusieurs fins]]
+[[Catégorie:Film d'Universal Pictures]]
+[[Catégorie:Film sur la guerre froide]]
+[[Catégorie:Film en anglais américain]]

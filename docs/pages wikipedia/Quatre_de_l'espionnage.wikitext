@@ -1,0 +1,82 @@
+{{Infobox Cinéma (film)
+| titre           = Quatre de l'espionnage
+| image           = Hitchcock secret agent.jpg
+| légende         = 
+| titre québécois = 
+| titre original  = {{lang|en|Secret Agent}}
+| réalisation     = [[Alfred Hitchcock]]
+| scénario        = [[Campbell Dixon]]<br />[[Alma Reville]]<br />[[Charles Bennett (scénariste)|Charles Bennett]]<br />[[Ian Hay]]<br />[[Jesse L. Lasky Jr.|Jesse Lasky Jr.]]<br />d'après [[William Somerset Maugham|W. Somerset Maugham]]
+| acteur          = [[John Gielgud]]<br />[[Peter Lorre]]
+| production      = <!-- Principale(s) société(s) de production -->
+| pays            = {{Royaume-Uni}}
+| genre           = [[Thriller (genre)|Thriller]], [[Film d'espionnage|espionnage]]
+| durée           = 83 minutes
+| année de sortie = 1936
+}}
+
+'''''Quatre de l'espionnage''''' (titre original : ''{{lang|en|Secret Agent}}'') est un [[film d'espionnage]] [[cinéma britannique|britannique]] réalisé par [[Alfred Hitchcock]], sorti en [[1936 au cinéma|1936]].
+
+== Synopsis ==
+Edgar Brodie ([[John Gielgud]]), un héros de guerre [[Grande-Bretagne|britannique]] est déclaré mort au combat par « R », le chef de l'[[Secret Intelligence Service|Intelligence Service]], afin de pouvoir être envoyé en mission secrète en [[Suisse]] sous l'identité de Richard Ashenden. Pour démasquer un espion allemand, il est aidé par le général ([[Peter Lorre]]), un sud-américain vulgaire et sans scrupules, et Elsa Carrington ([[Madeleine Carroll]]), qui se fait passer pour son épouse. Après avoir assassiné par erreur un de leurs concitoyens, Edgar et Elsa pensent à abandonner leur métier d'agents secrets mais apprennent finalement l'identité de l'espion, qui n'est autre que Robert Marvin ([[Robert Young (acteur)|Robert Young]]), un dandy qui courtisait Elsa. La mort de Marvin peut permettre la défaite de l'Allemagne pendant la [[Première Guerre mondiale]] mais Elsa, traumatisée du mort qu'elle a déjà sur la conscience, refuse l'exécution de l'espion dans un train rempli de soldats ennemis et attaqué par l'aviation britannique. Finalement, Marvin décède, ainsi que le Général. Edgar et Elsa quittent leurs fonctions d'agents secrets.
+
+== Fiche technique ==
+* Titre : ''Quatre de l'espionnage''
+* Titre original : ''{{lang|en|Secret Agent}}''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : [[Campbell Dixon]], [[Alma Reville]], [[Charles Bennett (scénariste)|Charles Bennett]], [[Ian Hay]], [[Jesse L. Lasky Jr.|Jesse Lasky Jr.]] d'après deux nouvelles de [[William Somerset Maugham]] ("The Traitor" et "The Hairless Mexican", dans le recueil ''[[Mr Ashenden, agent secret]]'')
+* Producteur : [[Michael Balcon]], [[Ivor Montagu]] ([[Gaumont British]])
+* Musique et direction musicale : [[Louis Levy (compositeur)|Louis Levy]]
+* Photographie : [[Bernard Knowles]]
+* Montage : [[Charles Frend]]
+* Décors : [[Otto Werndorff]] et [[Albert Jullion]]
+* Pays de production : {{Royaume-Uni}}
+* Filmé aux studios {{lien|lang=en|Lime Grove Studios|texte=Lime Grove}}
+* Genre : [[Thriller (genre)|Thriller]], [[Film d'espionnage|espionnage]]
+* Format : noir et blanc
+* Durée : 83 minutes
+* Dates de sortie : 
+** [[Royaume-Uni]] : {{date||mai|1936|au cinéma}} ([[Londres]])
+** [[États-Unis]] : {{date|12|juin|1936|au cinéma}} ([[New York]]) ; {{date|15|juin|1936|au cinéma}} (sortie nationale)
+
+== Distribution ==
+* [[Madeleine Carroll]] <small>(VF : [[Héléna Manson]])</small> : Elsa Carrington
+* [[Peter Lorre]] : Le Général
+* [[John Gielgud]] : Edgar Brodie / Richard Ashenden
+* [[Robert Young (acteur)|Robert Young]] : Robert Marvin
+* [[Percy Marmont]] : Caypor
+* {{lien|lang=en|trad=Florence Kahn (actress)|fr=Florence Kahn (ice)|texte=Florence (Marius Sorba) et (Basile Callen)Kahn}} : {{Mme}} Caypor
+* [[Charles Carson (acteur)|Charles Carson]] : « R »
+* [[Lilli Palmer]] : Lilli
+;Acteurs non crédités
+* [[Tom Helmore]] : Colonel Anderson
+* [[Howard Marion-Crawford]] : Karl, le fiancé de Lilli
+
+== Notes et références ==
+{{Références}}
+{{...}}
+
+== Voir aussi ==
+
+=== Articles connexes ===
+* [[Filmographie sur la Première Guerre mondiale]]
+
+=== Liens externes ===
+{{Autres projets|commons=Category:Secret Agent (1936 film)}}
+{{Liens}}
+
+{{Palette|Alfred Hitchcock}}
+
+{{Portail|Cinéma britannique|années 1930|Première Guerre mondiale|renseignement}}
+
+[[Catégorie:Film britannique sorti en 1936]]
+[[Catégorie:Thriller (film) britannique]]
+[[Catégorie:Film d'espionnage britannique]]
+[[Catégorie:Adaptation d'un roman britannique au cinéma]]
+[[Catégorie:Film tiré d'une œuvre de William Somerset Maugham]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film britannique en noir et blanc]]
+[[Catégorie:Film britannique sur la Première Guerre mondiale]]
+[[Catégorie:Film tourné dans le canton de Berne]]
+[[Catégorie:Film tourné à Londres]]
+[[Catégorie:Film se déroulant dans les Alpes]]
+[[Catégorie:Film en anglais britannique]]

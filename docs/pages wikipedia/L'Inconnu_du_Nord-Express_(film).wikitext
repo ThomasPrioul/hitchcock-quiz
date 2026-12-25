@@ -1,0 +1,136 @@
+{{Voir homonymes|L'Inconnu du Nord-Express}}
+{{Infobox Cinéma (film)
+| titre           = L'Inconnu du Nord-Express
+| image           = Strangers on a Train (film).jpg
+| upright         = 1.33
+| légende         = 
+| titre québécois = 
+| titre original  = {{Langue|en|Strangers on a Train}}
+| réalisation     = [[Alfred Hitchcock]]
+| scénario        = [[Raymond Chandler]]<br />{{lien|langue=en|Czenzi Ormonde}}<br />{{lien|langue=en|Whitfield Cook}} <small>(adaptation)</small>
+| acteur          = [[Farley Granger]]<br />[[Ruth Roman]]<br />[[Robert Walker (acteur)|Robert Walker]]<br />[[Patricia Hitchcock]]<br />[[Marion Lorne]]
+| production      = [[Warner Bros.]]
+| pays            = {{États-Unis}}
+| genre           = [[Thriller (genre)|thriller]], [[film noir]], [[Drame (cinéma)|drame]] 
+| durée           = {{unité|97|minutes}}
+| année de sortie = 1951
+}}
+[[Fichier:Strangers on a Train - Bruno on boat.png|right|250px|[[Robert Walker (acteur)|Robert Walker]]]]
+[[Fichier:Farley Granger in Strangers on a Train trailer.jpg|right|250px]]
+[[Fichier:Strangers of a Train - Merry-go-round.png|right|250px]]
+
+'''''L'Inconnu du Nord-Express''''' (''{{Langue|en|Strangers on a Train}}'') est un [[cinéma américain|film américain]] réalisé par [[Alfred Hitchcock]], sorti en [[1951 au cinéma|1951]], inspiré en partie du [[L'Inconnu du Nord-Express (roman)|roman homonyme]] de [[Patricia Highsmith]].
+
+== Synopsis ==
+L'intrigue débute par l'arrivée quasi simultanée et symétrique de deux hommes à la gare puis dans le train, mais filmés seulement au niveau de leurs chaussures. Cet incipit se termine au moment où le deuxième homme touche le premier de son pied sous une table en croisant ses jambes.
+
+Alors le premier, Bruno Anthony, s'étonne de se trouver en présence du célèbre tennisman Guy Haines. Dans la conversation, Bruno fait allusion au fait que les journaux parlent d'un possible prochain divorce de Guy et aussi de sa relation sentimentale avec Anne Morton, la fille du sénateur. Il évoque également sa propre relation problématique avec son père. Il fait alors mention de la manière dont le crime parfait pourrait être conçu, à partir du moment où il n'y a plus de mobile qui relie la victime et le meurtrier. Plus explicitement il évoque le scénario suivant de meurtres croisés: il tuerait Myriam, l'épouse de Guy tandis que Guy tuerait son père<ref>{{Ouvrage|langue=fr|titre=Petit Larousse des films|lieu=Paris|éditeur=Larousse|année=2009|pages totales=1023|passage=429-430|isbn=978-2-03-584322-7}}.</ref>. Guy ne prend pas au sérieux cette proposition et s'en va, mais perturbé, il en oublie son briquet sur lequel se trouvent gravées ses initiales et celles d'Anne. Bruno l'empoche discrètement.
+
+Peu après, arrivé à Metcalf, Guy apprend que son épouse ne veut plus divorcer, alors que c'est elle qui insistait au départ: elle veut maintenant l'empêcher d'épouser Anne et profiter de sa réussite. Au téléphone avec Anne, Guy hurle trois fois qu'il voudrait étrangler Myriam.
+Un soir, Bruno, de sa propre initiative, va commencer à suivre Myriam accompagnée de deux amis et la tue en l'étranglant sur l'île de l'amour, dans une fête foraine de Metcalf. Il ramasse ses lunettes (dont un verre est cassé) tombées à terre et le briquet qui aurait pu accuser Guy. Bruno se rend alors chez Guy pour lui avouer le crime (lui présente les lunettes comme preuve de ce qu'il avance) et lui demander sa contrepartie. Ce dernier refuse.
+
+L'enquête commence : la police soupçonne Guy qui est le mari, on vérifie son alibi et on le met sous surveillance. Bruno réapparaît à plusieurs reprises et referme peu à peu son piège sur Guy pour qu'il se sente obligé de commettre le crime convenu. Anne comprend peu à peu ce qui se passe et cherche à aider Guy, mais en vain. Guy se décide alors à aller chez le père de Bruno, non pas pour le tuer, mais pour lui avouer la vérité sur son fils et la folie de ce dernier. Or ce n'est pas le père, mais Bruno qu'il y trouve. Guy met par deux fois le poing dans la figure de Bruno, qui lui dit qu'il utilisera un moyen pour se venger. De plus, Anne de son côté essaie de rencontrer la mère de Bruno pour lui présenter les troubles de ce dernier. Sa mère nie le dérangement de son fils et prend congé d'Anne. On se demande si la mère n'est pas elle même comme son fils, quelqu'un de perturbée.
+
+Peu après, Bruno apprend à Guy qu'il va déposer son briquet sur les lieux du crime pour le faire accuser. Guy doit s'y rendre au plus vite, mais il doit d'abord remporter la finale de tennis (scènes simultanées du match et du voyage de Bruno vers Metcalf et l'île de la fête foraine) et échapper à la surveillance policière. Il y parvient de justesse. L'homme qui gère l'attraction de l'île de l'amour reconnaît Bruno et le film se termine sur le combat entre Guy et Bruno sur un manège lancé à toute vitesse. Lorsque le manège est arrêté brutalement, il se disloque et Bruno est grièvement blessé pris dans les ferrailles. Au moment de mourir, il n'avoue pas la vérité et continue d'affirmer que le briquet est sur les lieux du crime. Mais lorsqu'il meurt, sa main libère le briquet et innocente enfin Guy.
+
+== Fiche technique ==
+[[Fichier:Strangers on a Train (1951) - Trailer.webm|thumb|Bande annonce du film.]]
+* Titre original : ''{{Langue|en|Strangers on a Train}}''
+* Titre français : ''L'Inconnu du Nord-Express''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : [[Raymond Chandler]] et {{lien|langue=en|Czenzi Ormonde}}, adaptation de {{lien|langue=en|Whitfield Cook}}, d'après le [[L'Inconnu du Nord-Express (roman)|roman homonyme]] de [[Patricia Highsmith]]
+* Musique : [[Dimitri Tiomkin]]
+* Direction artistique : [[Ted Haworth]]
+* Photographie : [[Robert Burks]]
+* Costumes : [[Leah Rhodes]]
+* Montage : [[William H. Ziegler]]
+* Production : [[Alfred Hitchcock]]
+* Société de production : [[Warner Bros.]]
+* Budget : {{formatnum:1200000}} [[dollar américain|$]] (estimation)
+* Format : noir et blanc — [[Format 35 mm|{{unité|35|mm}}]] — [[Format d'image|1,37:1]] — son mono ([[RCA Sound System]])
+* Genre : [[Thriller (genre)|thriller]], [[film noir]], [[Drame (cinéma)|drame]] 
+* Durée : {{nombre|97|minutes}} (États-Unis) ; {{nombre|99|minutes}} (Royaume-Uni)
+* Pays de production : {{États-Unis}}
+* Dates de sortie : 
+** [[États-Unis]] : {{date|30|juin|1951|au cinéma}} (première), {{date|3|juillet|1951}} (sortie nationale)
+** [[France]] : {{date|9|janvier|1952|au cinéma}}
+* Classification :
+* Film interdit aux moins de 16 ans lors de sa sortie en [[France]]<ref>https://www.notrecinema.com/images/cache/l-inconnu-du-nord-express-affiche_48802_11810.jpg</ref>, puis reclassé tous publics lors de sa réédition en 1991
+* Affiches : [[Bill Gold]] ([[États-Unis]]), [[Boris Grinsson]] ([[France]])
+
+== Distribution ==
+* [[Farley Granger]] <small> ([[Doublage|VF]] : [[Michel Gudin]])</small> : Guy Haines
+* [[Ruth Roman]] <small> ([[Doublage|VF]] : [[Jacqueline Ferrière]])</small> : Anne Morton
+* [[Robert Walker (acteur)|Robert Walker]] <small> ([[Doublage|VF]] : [[Michel André (acteur)|Michel André]])</small> : Bruno Antony
+* [[Leo G. Carroll]] <small> ([[Doublage|VF]] : [[Abel Jacquin]])</small> : Le sénateur Morton
+* [[Patricia Hitchcock]] <small> ([[Doublage|VF]] : [[Rolande Forest]])</small> : Barbara Morton
+* [[Kasey Rogers|Laura Elliott]] <small> ([[Doublage|VF]] : [[Sylvie Deniau]])</small> : Miriam Joyce Haines
+* [[Marion Lorne]] <small> ([[Doublage|VF]] : [[Cécile Didier]])</small> : {{Mme}} Antony
+* [[Jonathan Hale]] <small> ([[Doublage|VF]] : [[Camille Guérini]])</small> : M. Antony
+* [[Howard St. John]] <small> ([[Doublage|VF]] : [[Claude Péran]])</small> : Le capitaine Turley
+* [[John Brown (acteur)|John Brown]] <small> ([[Doublage|VF]] : [[Paul Villé]])</small> : Le professeur Collins
+* [[Norma Varden]] <small> ([[Doublage|VF]] : [[Marguerite Duval]])</small> : {{Mme}} Cunningham
+* [[Robert Gist]] <small> ([[Doublage|VF]] : [[Robert Dalban]])</small> : Leslie Hennessy
+Et, parmi les acteurs non crédités <small> (par ordre alphabétique)</small>
+* [[Murray Alper]] <small> ([[Doublage|VF]] : [[Raymond Loyer]])</small> : Le loueur de canots
+* [[Leonard Carey]] : Le majordome des Antony
+* [[John Doucette]] <small> ([[Doublage|VF]] : [[René Blancard]])</small> : Le détective Hammond
+* [[Edward Hearn]] : Le lieutenant Campbell
+* [[Mary Alan Hokanson]] <small> ([[Doublage|VF]] : [[Mona Dol]])</small> : La secrétaire
+* [[perc Launders]] <small> ([[Doublage|VF]] : [[Raymond Destac]])</small> : Le sergent de police
+* [[Charles Meredith]] <small> ([[Doublage|VF]] : [[Jacques Berlioz (acteur)|Jacques Berlioz]])</small>: Le juge Donahue
+* [[Odette Myrtil]] : {{Mme}} Darville
+* [[Georges Renavent]] <small> ([[Doublage|VF]] : [[Jean-Henri Chambois]])</small>: Monsieur Darville
+* [[Dick Wessel]] <small> ([[Doublage|VF]] : [[Émile Duard]])</small>: Bill
+
+== Production ==
+''L'Inconnu du Nord-Express'' marque un tournant pour Hitchcock : c'est sa première production américaine indépendante, sans l'entremise d'un intermédiaire comme [[David O. Selznick]].
+
+Dans les années 1990, une variante du film est découverte par hasard par [[Warner Bros]]. Cette version dite britannique est présentée pour la première fois en 1996 à Los Angeles. Plus longue de deux minutes, elle diffère par quelques scènes, comme l'ouverture dans le train et le final à la fête foraine, qui contribuent à renforcer le charme dérangeant du personnage de Bruno Antony. Hitchcock n'a jamais mentionné cette version, et on ne sait pas exactement ce qui l'a motivée. On peut supposer que sa nouvelle autonomie l'a poussé à la préparer par sécurité, pour l'éventualité où les projections tests de la version originale rencontreraient un échec<ref>{{Article|langue=en|auteur=Bill Desowitz|titre=Same Strangers, Different 'Train'|périodique=[[Los Angeles Times]]|date=17 novembre 1996|lire en ligne=https://www.latimes.com/archives/la-xpm-1996-11-17-ca-65428-story.html|consulté le=11 décembre 2021}}</ref>.
+
+== Lieux de tournage ==
+* [[Pennsylvania Station (New York)|Pennsylvania Station]] à [[New York]] (six jours)
+* la station de chemin de fer de [[Danbury (Connecticut)|Danbury]], dans le [[Connecticut]]
+* divers endroits autour de [[Washington (district de Columbia)|Washington]]
+* le parc d'attractions de [[Chatsworth (Los Angeles)|Chatsworth]], en [[Californie]]
+* le [[Tunnel of love (attraction)|Tunnel of Love]] d'une fête foraine de [[Canoga Park]], en Californie
+* [[Forest Hills (Queens)|Forest Hills]] pour le match de tennis
+
+== Autour du film ==
+Le [[caméo]] habituel d'[[Alfred Hitchcock]] survient à la dixième minute : c'est le voyageur qui monte dans le train avec une [[contrebasse]] à la gare de Metcalf.
+
+[[Robert Walker (acteur)|Robert Walker]] étant mort avant l'achèvement de son film suivant ''[[My Son John]]'', le réalisateur [[Leo McCarey]] a emprunté à Alfred Hitchcock plusieurs plans de ''L'Inconnu du Nord-Express'' et les a intégrés dans son film. Un rictus de vengeance de Bruno, au moment où il meurt dans l'accident du manège, devient chez McCarey le sourire d'un espion communiste qui, agonisant dans un accident de voiture, retrouve la paix avec lui-même après avoir confessé ses crimes<ref>{{Ouvrage|langue=en|auteur1=Bernard F. Dick|titre=The Screen Is Red|sous-titre=Hollywood, Communism, and the Cold War|éditeur=[[University Press of Mississippi]]|année=2016|isbn=|lire en ligne={{Google Livres|XkiFCwAAQBAJ|page=113}}}}.</ref>.
+
+== Reprises ==
+* 2007 : ''[[Strangers (film indien, 2007)|Strangers]]'' de [[Aanand L. Rai]]
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Autres projets|commons=Category:Strangers on a Train (film)}}
+{{Liens}}
+
+{{Palette|Alfred Hitchcock|Patricia Highsmith}}
+
+{{Portail|cinéma américain|années 1950|chemin de fer|Warner Bros. Discovery}}
+
+{{CLEDETRI:Inconnu du nord express, L'}}
+[[Catégorie:Film américain sorti en 1951]]
+[[Catégorie:Thriller (film) américain]]
+[[Catégorie:Film noir américain]]
+[[Catégorie:Film dramatique américain]]
+[[Catégorie:Film américain en noir et blanc]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film de Warner Bros.]]
+[[Catégorie:Film tourné à Manhattan]]
+[[Catégorie:Film tourné au Connecticut]]
+[[Catégorie:Film tourné en Californie]]
+[[Catégorie:Film tourné dans le Queens]]
+[[Catégorie:Film tourné à Washington (district de Columbia)]]
+[[Catégorie:Film ferroviaire]]
+[[Catégorie:Adaptation d'un roman américain au cinéma]]
+[[Catégorie:Film tiré d'une œuvre de Patricia Highsmith]]
+[[Catégorie:Film noir cité par Patrick Brion]]
+[[Catégorie:Film inscrit au National Film Registry]]
+[[Catégorie:Film en anglais américain]]

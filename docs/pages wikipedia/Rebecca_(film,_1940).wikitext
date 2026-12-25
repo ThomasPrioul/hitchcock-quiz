@@ -1,0 +1,170 @@
+{{Voir homonymes|Rebecca}}
+{{Infobox Cinéma (film)
+ | titre           = Rebecca
+ | image           = Rebecca (1939 poster).jpeg
+ | upright         = 
+ | légende         = Affiche du film.
+ | titre québécois = 
+ | titre original  = 
+ | réalisation     = [[Alfred Hitchcock]]
+ | scénario        = Scénario<br />[[Joan Harrison (scénariste)|Joan Harrison]]<br />[[Robert E. Sherwood]]<br />Adaptation<br />[[Philip MacDonald]]<br />{{lien|lang=en|trad=Michael Hogan (screenwriter)|fr=Michael Hogan (scénariste)|texte=Michael Hogan}}<br />d'après le roman de<br />[[Daphné du Maurier]]
+ | acteur          = [[Laurence Olivier]]<br />[[Joan Fontaine]]<br />[[George Sanders]]<br />[[Judith Anderson]]
+ | production      = [[Selznick International Pictures]]
+ | pays            = {{États-Unis}}
+ | genre           = [[Drame (cinéma)|Drame]], [[Thriller (genre)|thriller]], [[Film d'amour|romance]]
+ | durée           = {{unité|130|minutes}}
+ | année de sortie = 1940
+}}
+
+'''''Rebecca''''' est le premier [[cinéma américain|film américain]] réalisé par [[Alfred Hitchcock]], sorti en [[1940 au cinéma|1940]]. C'est l'adaptation du [[Rebecca (roman)|roman]] de [[Daphné du Maurier]] publié en [[1938 en littérature|1938]].  
+
+Le souvenir d'une femme morte est omniprésent auprès de celui qui fut son mari, auprès de la nouvelle épouse de celui-ci et auprès de leur gouvernante, un an après sa mort.
+
+== Synopsis ==
+
+[[Fichier:Laurence Olivier Joan Fontaine Rebecca.JPG|vignette|left|[[Laurence Olivier]] et [[Joan Fontaine]].]]
+{{Mrs|Edythe Van Hopper}}, accompagnée de sa jeune dame de compagnie<ref>Le prénom de la future {{Mrs|de Winter}} n'est jamais prononcé dans le film.</ref>, en villégiature à [[Monte-Carlo]] croise un riche veuf, Maxim de Winter. Ce dernier séduit la jeune femme et l'épouse dans la foulée. Il l'emmène dans sa demeure ancestrale de Manderley, quelque part sur la côte de [[Cornouailles]].
+
+Les premiers contacts avec le personnel du château, régenté par la peu amène gouvernante {{Mrs|Danvers}}, sont d'abord difficiles, la jeune épouse ne se sentant pas à la hauteur. Quant à {{Mrs|Danvers}}, attachée depuis toujours au service de feue {{Mrs|de Winter}}, Rebecca, et lui vouant une passion sans limite, même à titre posthume, elle n'accepte pas l'intrusion de l'« usurpatrice » et affiche ouvertement son inimitié.
+
+Le souvenir de l'épouse disparue et vénérée continue de hanter le sombre château. Les incidents se multiplient avec {{Mrs|Danvers}}, Maxim de Winter fait preuve de sautes d'humeur et d'accès de colère, jusqu'à l'ouverture du bal qu'il a accepté et dont il laisse l'organisation à sa nouvelle épouse...
+
+== Fiche technique ==
+* Titre : ''Rebecca''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : [[Joan Harrison (scénariste)|Joan Harrison]], [[Robert E. Sherwood]]
+* Adaptation : [[Philip MacDonald]], {{lien|lang=en|trad=Michael Hogan (screenwriter)|fr=Michael Hogan (scénariste)|texte=Michael Hogan}}, d'après le roman de [[Daphné du Maurier]]
+* Décors : [[Lyle Wheeler]]
+* Photographie : [[George Barnes (directeur de la photographie)|George Barnes]], [[Archie Stout]] <small>(seconde équipe, non crédité)</small>
+* Montage : [[Hal C. Kern]], [[James E. Newcom]] et {{Lien|W. Donn Hayes}} (non crédité)
+* Effets spéciaux : {{Lien|trad=Jack Cosgrove (special effects artist)|texte=Jack Cosgrove}}
+* Musique : [[Franz Waxman]] et [[Hans Sommer (compositeur)|Hans Sommer]] (musique additionnelle)
+* Production : [[David O. Selznick]] pour Selznick International Pictures
+* Pays de production : {{États-Unis}}
+* Format : Noir et blanc - [[Format 35 mm|35 mm]] - [[Format d'image|1,37:1]] - [[Monophonique|Mono]]
+* Genre : [[Drame (cinéma)|Drame]], [[Thriller (genre)|thriller]], [[Film d'amour|romance]]
+* Langue : [[anglais]]
+* Durée : 130 minutes
+* Dates de sortie en salles : 
+** [[États-Unis]] : 
+*** {{date|27|mars|1940|au cinéma}} (première mondiale à [[Los Angeles]])
+*** {{date|28|mars|1940|au cinéma}} (première à [[New York]])
+*** {{date|12|avril|1940|au cinéma}} (sortie nationale)
+** [[France]] : {{date|22|mai|1947|au cinéma}}
+* Affiches : [[Macario Gómez Quibus]] (Espagne), [[Boris Grinsson]] (France)
+
+== Distribution ==
+[[Image:RebeccaTrailer.jpg|vignette|[[Judith Anderson]] et [[Joan Fontaine]].]]
+* [[Laurence Olivier]] <small>(VF : [[Marc Valbel]])</small> : Maxim de Winter dit « Max » (George Fortescue Maximilien de Winter) (George Victor Maximilien de Winter dans la VF)
+* [[Joan Fontaine]] <small>(VF : [[Mony Dalmès]])</small> : la nouvelle Madame de Winter
+* [[George Sanders]] <small>(VF : [[René Fleur]])</small> : Jack Favell (Jacques dans la VF), vendeur de voitures, cousin et amant de Rebecca
+* [[Judith Anderson]] <small>(VF : [[Tania Balachova]])</small> : Madame Danvers dite « Danny », gouvernante de Manderley
+* [[Nigel Bruce]] <small>(VF : [[Camille Guérini]])</small> : le major Giles Lacy, beau-frère de Maxim
+* [[Reginald Denny]] <small>(VF : Gérard Férat)</small> : Frank Crawley, intendant de Manderley et ami de Maxim
+* [[C. Aubrey Smith]] <small>(VF : [[Henry Valbel]])</small> : le colonel Julyan, juge de paix local
+* [[Gladys Cooper]] <small>(VF : [[Maya Noël]])</small> : Beatrice Lacy, sœur de Maxim
+* [[Florence Bates]] <small>(VF : [[Germaine Kerjean]])</small> : {{Mrs}} Edythe Van Hopper
+* [[Melville Cooper]] : Coroner
+* [[Leo G. Carroll]] <small>(VF : [[Jean Gournac]])</small> : {{Dr}} Baker
+* [[Leonard Carey]] <small>(VF : [[Jean d'Yd]])</small> : Ben
+* [[Lumsden Hare]] : Tabbs
+* [[Edward Fielding]] : Frith
+* [[Philip Winter]] : Robert
+* [[Forrester Harvey]] : Chalcroft
+* [[Billy Bevan]] <small>(VF : [[Alfred Argus]])</small> : le policier <small>(non crédité)</small>
+* [[Gino Corrado]] : le directeur de l'hôtel <small>(non crédité)</small>
+
+== Production ==
+=== Contexte ===
+Bien que ''Rebecca'' soit le premier film qu'il a tourné en Amérique, [[Alfred Hitchcock]] n'en reste pas moins fidèle à son [[Royaume-Uni]] natal. En effet, l'histoire (dont les scènes-clé se déroulent dans un manoir de la côte de [[Cornouailles]]) est adaptée d'un roman de la romancière britannique [[Daphné du Maurier]].
+
+Différents comédiens furent envisagés pour le rôle de Maxim de Winter avant qu'Hitchcock ne parvienne à imposer [[Laurence Olivier]]. Le choix de l'interprète de la seconde Mme de Winter fut plus complexe et plusieurs dizaines d'actrices, dont [[Margaret Sullavan]], [[Anne Baxter]] et [[Vivien Leigh]] (alors compagne de Laurence Olivier) furent testées avant que [[Joan Fontaine]], alors âgée de 22 ans, n'obtienne finalement le rôle<ref>{{Ouvrage|auteur1=Patrick Brion|titre=Hitchcock. Biographie, filmographie illustrée, analyse critique|lieu=Paris|éditeur=[[La Martinière Groupe|Éditions de La Martinière]]|année=2000|pages totales=591|passage=439-442|isbn=9782732426570}}</ref>.
+
+=== Relations Selznick-Hitchcock ===
+La collaboration [[David O. Selznick|Selznick]]-Hitchcock fut orageuse. Le producteur remania de nombreuses scènes<ref>''Hitchcock and Selznick: The Rich and Strange Collaboration of Alfred Hitchcock and David O. Selznick in Hollywood'' de Leonard J. Leff, University of California Press 1999 ; [https://books.google.co.uk/books?id=BqfKN15yPNMC&pg=PA78&lpg=PA78&dq=hitchcock+rebecca+shooting+editing&source=bl&ots=gmT4u-desk&sig=M1GEPYiCQX0-DHAvillFj-0XRn0&hl=en&sa=X&ei=HhkVUrLoDILTswaxloCQCQ&ved=0CDwQ6AEwBzge#v=onepage&q=hitchcock%20rebecca%20shooting%20editing&f=false voir sur ''books.google.co.uk''.]</ref>, ce qui incita par la suite Alfred Hitchcock à tourner en utilisant la technique du [[tourné-monté]] (en suivant le fil du scénario), afin d'offrir moins de latitude d'intervention au directeur du studio. Hitchcock tint cependant compte de certaines remarques de Selznick à propos du scénario dans la réécriture de celui-ci en amont du tournage.
+
+=== Tournage ===
+Le film a été entièrement tourné en [[Californie]], et essentiellement en studio. C'est pour cela que l’on ne voit jamais la façade de Manderley en plein jour.
+
+=== Caméo ===
+Hitchcock apparaît en [[caméo]] dans le dernier quart du film : il se trouve à proximité de la cabine téléphonique d'où Favell appelle Madame Danvers pour lui décrire la tournure que prennent les événements.
+
+Deux versions de la scène existent. Une des versions semble avoir été coupée dans certains montages, l'autre moins flagrante est visible sur tous les montages<ref>[https://www.radiofrance.fr/franceinter/podcasts/hitchcock-truffaut-secrets-de-fabrication/rebecca-9891319 Cf. ''Hitchcock-Truffaut : secrets de fabrication''] : {{citation|Caméo : Vers la fin du film, près de la cabine téléphonique, le personnage de Favell raconte au téléphone à Mrs. Danvers la tournure des événements. Cette scène semble avoir été coupée au montage dans certaines versions}}, sur [[France Inter]].</ref>{{,}}<ref>{{en}} [https://www.tasteofcinema.com/2014/the-10-most-difficult-to-spot-cameos-in-the-american-films-of-alfred-hitchcock/ Sur ''tasteofcinema.com''] : {{citation|''Perhaps because this was his first American film and the practice of the cameo was not well established, the cameo in Rebecca is virtually impossible to spot without help. Hitchcock can be glimpsed very briefly walking in the background past George Sanders 2 hours and 7 minutes into the film (just before the film ends).''}}</ref>{{,}}<ref>[https://moncinemaamoi.blog/2019/12/25/rebecca-alfred-hitchcock-1940/ Sur ''Mon cinéma à moi''] : {{citation|Une fois n’est pas coutume, Hitchcock apparaît presque à la fin du film. Il figure un passant ordinaire, traversant derrière Favell. Le réalisateur s’était d’abord filmé attendant devant la cabine téléphonique qu’elle se libère, avant de se rabattre sur une apparition plus discrète. Le moment n’est pourtant pas anodin, puisque l’appel téléphonique va provoquer la réaction de Mrs Danvers et la destruction de Manderley.}}</ref>.
+
+=== Promotion ===
+[[Fichier:Rebecca (1940) - Trailer.webm|vignette|centre|Bande annonce du film.]]
+Hitchcock comptait sur la popularité du roman pour promouvoir son premier film américain. Un slogan disait {{citation|''You loved the novel, you'll live the film''}} (« Vous avez aimé le roman, vous vivrez le film »).
+
+== Homosexualité ==
+Le film a fait l'objet de nombreuses interprétations<ref>Cf. notamment le documentaire ''[[The Celluloid Closet]]''.</ref> selon lesquelles le scénario suggérerait une relation [[Lesbianisme|saphique]] entre Madame Danvers et Rebecca.
+
+Ces interprétations s'appuient surtout sur la scène où Madame Danvers exhibe et caresse les dessous et manteaux de fourrure de la défunte, puis proclame la passion qu'elle éprouvait à son égard ; sous-entendus repris dans la scène où Max De Winter révèle à sa nouvelle épouse qu'il découvrit peu de temps après son premier mariage « la vraie nature » de Rebecca. Interprétation rendue plausible par le jugement très négatif qu'avait Hitchcock concernant l'homosexualité, comme on peut le constater dans le film [[la Corde]].
+
+== Postérité ==
+* La silhouette de Madame Danvers ([[Judith Anderson]]) fut reprise pour le personnage de [[Lady Trémaine]], la marâtre du dessin animé ''[[Cendrillon (film, 1950)|Cendrillon]]'' (1950) de [[Walt Disney Pictures]]<ref name="Disney and Europe p210">{{en}} Robin Allan, ''[[Référence:Walt Disney and Europe (Robin Allan)|Walt Disney and Europe]]'', {{p.|210}}.</ref>{{,}}<ref name="Il était une fois Walt Disney p200">Bruno Girveaun, ''[[Référence:Il était une fois Walt Disney : Aux sources de l'art des studios Disney|Il était une fois Walt Disney : Aux sources de l'art des studios]]'', {{p.|200}}.</ref>.
+* Le château de Manderley a inspiré [[Orson Welles]] pour son [[Xanadu (Citizen Kane)|Xanadu]], le gigantesque château du film ''[[Citizen Kane]]''.
+* Le film a fait l'objet d'un [[remake]], ''[[Rebecca (film, 2020)|Rebecca]]'', réalisé par [[Ben Wheatley]] et sorti en [[2020 au cinéma|2020]] sur la plateforme [[Netflix]]. Une mini-série télévisée a également été diffusée en 1997 avec [[Charles Dance]] dans le rôle de Maxim de Winter, [[Diana Rigg]] dans le rôle de Madame Danvers et [[Emilia Fox]] dans le rôle de la seconde Madame de Winter<ref>{{Lien web |titre=Rebecca |url=https://www.imdb.com/fr/title/tt0119991/ |site=Internet Movie Database |consulté le=23 mars 2026}}</ref>.
+
+=== Perception par le public ===
+Le roman de Daphné Du Maurier a connu un tel succès qu'il a été filmé par plusieurs cinéastes dans les années qui ont suivi. Le film n'est pas néanmoins le plus connu d'Alfred Hitchcoock, davantage célèbre pour ses films policiers<ref>{{Ouvrage|langue=fr|langue originale=en|titre=1001 films à voir avant de mourir|lieu=Paris|éditeur=Omnibus|pages totales=960|isbn=9782258197046}}</ref>.
+
+== Commentaires d'Alfred Hitchcock ==
+{{Citation bloc|Ce n'est pas un film d'Hitchcock. C'est une sorte de conte et l'histoire elle-même appartient à la fin du {{s-|XIX}}. C'était une histoire assez vieux jeu, assez démodée. ''Rebecca'' est une histoire qui manque d'humour<ref name="HT">[[François Truffaut]], ''Le Cinéma selon Hitchcock'', [[Éditions Robert Laffont|Robert Laffont]], 1966.</ref>.}}
+{{citation bloc|Je pense que d'une certaine manière, le film est l'histoire d'une maison ; on peut aussi dire que la maison est un des trois personnages principaux du film.<br>Souvenez-vous que la maison n'avait aucune situation géographique ; elle était complètement isolée. C'est instinctif de ma part. Je dois garder cette maison isolée pour m'assurer que la peur y sera sans recours. La maison dans ''Rebecca'' est éloignée de tout. Vous ne savez même pas de quelle ville elle dépend<ref name="HT"/>.}}
+
+== Récompenses ==
+* [[Oscars du cinéma]] (''Academy Awards)'' [[13e cérémonie des Oscars|1941]] :
+** [[Oscar du meilleur film]] : [[David O. Selznick]], producteur
+** [[Oscar de la meilleure photographie]] : [[George Barnes (directeur de la photographie)|George Barnes]] {{commentaire|''Rebecca'' est le seul film d'Hitchcock qui a obtenu l'[[Oscar du meilleur film]], attribué au producteur et non au réalisateur.}}
+
+À cela s'ajoutent 9 nominations dans d'autres catégories :
+* [[Oscar du meilleur acteur]] : [[Laurence Olivier]]
+* [[Oscar de la meilleure actrice]] : [[Joan Fontaine]]
+* [[Oscar de la meilleure actrice de second rôle]] : [[Judith Anderson]]
+* [[Oscar de la meilleure direction artistique]] : [[Lyle R. Wheeler]]
+* [[Oscar du meilleur réalisateur]] : [[Alfred Hitchcock]]
+* [[Oscar des meilleurs effets visuels]] : [[Jack Cosgrove]] (photographie) et [[Arthur Johns]] (son)
+* [[Oscar du meilleur montage]] : [[Hal Kern]]
+* [[Oscar de la meilleure musique de film]] : [[Franz Waxman]]
+* [[Oscar du meilleur scénario adapté]] : [[Joan Harrison (scénariste)|Joan Harrison]] et [[Robert E. Sherwood]]
+
+== Notes et références ==
+{{références}}
+
+== Voir aussi ==
+{{Autres projets
+|wikiquote=Rebecca (film, 1940)
+|commons=Category:Rebecca (film)}}
+=== Bibliographie ===
+* ''Hitchcock/[[François Truffaut|Truffaut]]'', avec la collaboration d'[[Helen Scott]], Paris, Ramsay, 1985 {{ISBN|2-8595-6349-0}}, édition définitive.
+* [[Laurent Bourdon]], ''Dictionnaire Hitchcock'', préface de [[Claude Chabrol]], Paris, Larousse, {{coll|In extenso}}, 2007 {{ISBN|978-2-0358-3668-7}}.
+
+=== Liens externes ===
+{{Liens}}
+
+{{Palette|Oscar du meilleur film|Alfred Hitchcock}}
+{{Portail|cinéma américain|années 1940}}
+
+[[Catégorie:Film américain sorti en 1940]]
+[[Catégorie:Film dramatique américain]]
+[[Catégorie:Thriller (film) américain]]
+[[Catégorie:Film romantique américain]]
+[[Catégorie:Thriller psychologique (film)]]
+[[Catégorie:Film romantique des années 1940]]
+[[Catégorie:Film américain en noir et blanc]]
+[[Catégorie:Film en anglais]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film produit par David O. Selznick]]
+[[Catégorie:Film de Selznick International Pictures]]
+[[Catégorie:Film d'United Artists]]
+[[Catégorie:Film se déroulant à Monaco]]
+[[Catégorie:Film sur les fantasmes]]
+[[Catégorie:Film sur le deuil]]
+[[Catégorie:Film sur le veuvage]]
+[[Catégorie:Film sur la psychologie]]
+[[Catégorie:Film sur la domesticité]]
+[[Catégorie:Adaptation d'un roman britannique au cinéma]]
+[[Catégorie:Film inscrit au National Film Registry]]
+[[Catégorie:Oscar du meilleur film]]
+[[Catégorie:Film avec un Oscar de la meilleure photographie]]
+[[Catégorie:Film nommé aux Oscars]]

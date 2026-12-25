@@ -1,0 +1,77 @@
+{{homon|17 (nombre)}}
+{{Infobox Cinéma (film)
+ | titre           = Numéro dix-sept
+ | image           = Leytonstone tube station - Hitchcock Gallery- Number 17 (1932) (geograph 4081879).jpg
+ | légende         = Mosaïque représentant une scène du film dans la [[Leytonstone (métro de Londres)|station de métro de Leytonstone]] ([[Londres]]).
+ | titre québécois = 
+ | titre original  = {{lang|en|Number Seventeen}}
+ | réalisation     = [[Alfred Hitchcock]]
+ | scénario        = Alfred Hitchcock<br />[[Alma Reville]]<br />{{lien|Rodney Ackland}}<br />d'après [[Joseph Jefferson Farjeon]]
+ | acteur          = [[Anne Grey]]<br />[[Leon M. Lion]]
+ | production      = British International Pictures
+ | pays            = {{Royaume-Uni}}
+ | genre           = [[Film policier|Policier]]
+ | durée           = {{unité|64|min}}
+ | année de sortie = 1932
+}}
+
+'''''Numéro dix-sept''''' (''{{lang|en|Number Seventeen}}'') est un [[cinéma britannique|film britannique]] réalisé par [[Alfred Hitchcock]], sorti en [[1932]].
+
+== Synopsis ==
+Minuit. Un passant remarque une étrange lueur au n°17 de la rue, il s'agit d'une maison inhabitée mais dont la porte est ouverte. Intrigué, il entre et tombe sur un cadavre mais il s'aperçoit qu'à cette heure indue, il y a paradoxalement plus de monde qu'il pourrait le croire. En effet, il croise par la suite un vagabond légèrement dingue, des étranges « acheteurs » qui se présentent à la porte, armés, et une ravissante jeune femme qui tombe du ciel. Pour ne rien arranger les choses, le cadavre disparaît de lui-même ! La nuit risque d'être assez longue pour les protagonistes...
+
+==Notes==
+*C'est un des premiers films du Maître à utiliser la technique du [[MacGuffin]], marque de fabrique du cinéaste : sujet central de l'histoire, objet de toutes les attentions des protagonistes mais dont le spectateur se moque totalement car peu utile au déroulement de l'intrigue. Ici, il s'agit du collier de diamants.
+
+== Fiche technique ==
+* Scénario : [[Alfred Hitchcock]], [[Alma Reville]] et {{lien|Rodney Ackland}} d'après la pièce et le roman de [[Joseph Jefferson Farjeon]]
+* Producteur de la pièce : [[Léon M. Lion]]
+* Images : [[Jack E. Cox|Jack J. Cox]] et [[Byran Langley]]
+* Décors : C. Wilfred Arnold
+* Son : A.D. Valentine
+* Montage : A.C. Hammond
+* Musique : [[Adolph Hallis]]
+* Assistant Réalisateur : [[Frank Mills]]
+* Production : British International Pictures
+* Producteur exécutif : [[John Maxwell (producteur)|John Maxwell]]
+* Studio : [[Studios d'Elstree|Elstree]]
+* Format : noir et blanc - [[Format 35 mm|35mm]] - [[1,31:1|1,20:1]]
+* Genre : policier
+* Durée : 64 min
+* Sortie : {{date||juillet|1932|au cinéma}} en [[Angleterre]]
+
+== Distribution ==
+* [[Anne Grey]] : Nora Brant
+* [[Leon M. Lion]] : Ben
+* [[John Stuart (acteur)|John Stuart]] : le détective Barton
+* [[Donald Calthrop]] : Brant
+* [[Barry Jones (acteur)|Barry Jones]] : Henri Doyle
+* [[Ann Casson]] : Rose Ackroyd
+* [[Henry Caine]] : Mr. Ackroyd
+* [[Garry Marsh]] : Sheldrake
+* [[Herbert Langley]] : le garde
+
+== Autour du film ==
+* ''Numéro 17'' est le dernier film qu'[[Alfred Hitchcock]] tourna pour la British International Pictures.
+
+== Notes et références ==
+{{Références}}
+{{...}}
+
+== Liens externes ==
+{{Autres projets|commons=Category:Number Seventeen (1932 film)}}
+{{Liens}}
+* [http://www.rayonpolar.com/Films/hitchcock_affiche.php?numero=20 Ébauche d'analyse Extrait]
+
+{{Palette Alfred Hitchcock}}
+
+{{Portail|cinéma britannique|années 1930}}
+
+{{DEFAULTSORT:Numero 17}}
+[[Catégorie:Film britannique sorti en 1932]]
+[[Catégorie:Film policier britannique]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film britannique en noir et blanc]]
+[[Catégorie:Film de British International Pictures]]
+[[Catégorie:Adaptation d'une pièce de théâtre britannique au cinéma]]
+[[Catégorie:Film en anglais britannique]]

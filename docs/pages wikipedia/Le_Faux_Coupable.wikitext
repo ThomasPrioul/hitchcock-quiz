@@ -1,0 +1,120 @@
+{{voir homonymes|Faux Coupable}}
+{{Infobox Cinéma (film)
+| titre           = Le Faux Coupable
+| image           = The-Wrong-Man-poster.jpg
+| upright         = 1.33
+| légende         = Affiche du film.
+| titre québécois = 
+| titre original  = {{lang|en|The Wrong Man}}
+| réalisation     = [[Alfred Hitchcock]]
+| scénario        = [[Maxwell Anderson]]<br />[[Angus MacPhail]]
+| musique         = [[Bernard Herrmann]]
+| acteur          = [[Henry Fonda]]<br />[[Vera Miles]]
+| production      = [[Warner Bros. Pictures]]
+| pays            = {{États-Unis}}
+| genre           = [[Drame (cinéma)|Drame]]
+| durée           = {{unité|105|minutes}}
+| année de sortie = 1956
+}}
+'''''Le Faux Coupable''''' (''{{lang|en|The Wrong Man}}'') est un [[Film (cinéma) |film]] [[Drame  (cinéma) |dramatique]] [[cinéma américain |américain]] réalisé par [[Alfred Hitchcock]], sorti en [[1956]] et relatant un {{nobr|fait-divers}} réel.
+
+Hitchcock eut l'idée de ce film<ref name="Hitchcock-Truffaut-1993">''Hitchcock-Truffaut, édition définitive'', avec Helen Scott, Paris, Gallimard, 1993, {{p.|199-206}}.</ref> en lisant l'article « {{lang|en|A Case of Identity}} » (Une affaire d'identité) signé [[Herbert Brean]] et paru dans ''[[Life|Life magazine]]'' le {{date-|29 juin 1953}} relatant le drame vécu par la famille Balestrero<ref>[https://books.google.co.uk/books?id=CkgEAAAAMBAJ&lpg=PP1&pg=PA97#v=onepage&q&f=false ''A Case of Identity''], article publié dans ''[[Life magazine]]'', 29 juin 1953 comportant des photographies judiciaires : le journaliste situe le début du drame au 14 janvier 1953.</ref>.
+
+Hitchcock exploite ici le thème de « l'homme accusé d'un crime commis par un autre », très présent dans son œuvre, mais, pour son dernier film tourné avec la [[Warner Bros. Pictures|Warner]], ce fut un échec sur le plan commercial<ref name="Hitchcock-Truffaut 1993">{{p.|191}} et 205.</ref>.
+
+== Synopsis ==
+[[Fichier:The Wrong Man (1956) - Trailer.webm|thumb|Bande annonce du film.]]
+[[Fichier:Vera Miles in The Wrong Man trailer.jpg|vignette|[[Vera Miles]] jouant Rose, l'épouse de Manny.]]
+Christopher Balestrero ([[Henry Fonda]]), surnommé « Manny », joue de la [[contrebasse]] dans une formation de jazz-latino qui se produit au [[Stork Club]] à [[New York]]. Travaillant de nuit, il semble heureux avec Rose ([[Vera Miles]]), son épouse, et leurs deux fils, âgés de 8 et 5 ans. Cependant, il se débat entre ses factures à payer, quelques dettes à rembourser (moins de 50 dollars) : le couple n'a pas d'argent de côté et doit continuellement emprunter. 
+
+Alors qu'il se rend au siège de sa compagnie d'assurances afin de demander un prêt de {{unité|300|dollars}} pour offrir des soins dentaires à Rose, la guichetière le reconnaît formellement comme étant l'homme qui y a commis un hold-up il y a peu. Arrêté, Manny est alors traîné par la police dans plusieurs autres commerces qu'il aurait également braqué et, à chaque fois, est reconnu par les propriétaires. Manny croit à un malentendu sans conséquences, mais il finit par être confondu car son écriture s'avère être la même que celle de la personne recherchée. Il est donc emprisonné pour agression et vol à main armée. Il est cependant [[libération sous caution|libéré sous caution]], contre {{nombre|7500}} dollars payés par son beau-frère, puis, avec l'aide d'un avocat, {{Lien|langue=en|fr=Frank D. O'Connor}}, il tente de reconstituer son emploi du temps, d'établir des alibis afin de se disculper au cours du procès prévu. Il retourne avec sa femme dans une pension située à la campagne, tenue par les Ferrero, et retrouvent les noms et adresses de deux pensionnaires susceptibles de témoigner qu'ils étaient bien avec eux le {{date-|9 juillet}}, à la campagne, et non à New York. Malheureusement, les deux témoins sont morts entre-temps. De retour au cabinet de maître O'Connor, Manny se rend compte que Rose manifeste un étrange comportement : elle semble ailleurs et résignée. Un matin, Manny, rentrant du club, découvre Rose habillée, assise au bord du lit. Elle lui avoue qu'elle ne peut plus dormir depuis qu'elle sait que rien ne peut plus prouver l'innocence de son mari. Parlant d'un complot, soupçonnant même son mari de mentir, elle se met soudain à le frapper, puis se rend compte qu'elle doit consulter un médecin. Ce dernier l'ausculte et livre son diagnostic à Manny : Rose croit de toutes ses forces qu'elle est coupable de tout ce qui est arrivé, qu'elle attire le malheur. Elle souffre d'un [[délire de persécution]] et doit être placée dans un établissement de soin psychiatrique.
+
+Le procès s'ouvre mais au cours de l'audition d'un témoin effectuée par l'avocat O'Connor qui se montre particulièrement pointilleux, l'un des jurés se lève et exprime son agacement : le procès est alors ajourné pour [[vice de forme]], tout est à recommencer. Manny commence à perdre espoir, mais, profondément catholique, il se met à réciter une prière : durant celle-ci, un [[fondu enchaîné]] montre la silhouette puis le visage d'un individu (joué par [[Richard Robbins (acteur)|Richard Robbins]]) portant chapeau qui pénètre dans un magasin, et sous la menace, demande à la vendeuse le contenu de la caisse. Alerté, le propriétaire arrive et réussit à immobiliser le voleur. La police est alertée, l'homme est arrêté et conduit au commissariat. Le détective Matthews le croise dans les couloirs et finit par comprendre la méprise : ce type est le « sosie » de Manny qui est donc innocent. Plus tard, les autres commerçants viennent formellement identifier le vrai coupable, puis, recroisent Manny, non sans malaise.
+
+Libre et innocenté, Manny se précipite à la clinique pour annoncer à Rose la bonne nouvelle. Mais elle ne l'entend pas, elle est « ailleurs ».
+
+L'épilogue montre les Balestrero se promenant près du littoral en Floride : Rose, après deux ans de soin, a retrouvé sa famille laquelle a décidé de quitter les lieux du drame.
+
+== Fiche technique ==
+* Titre : ''Le Faux Coupable''
+* Titre original : ''{{lang|en|The Wrong Man}}''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : d'après ''The True Story of Christopher Emmanuel Balestrero'' de [[Maxwell Anderson]], remanié par [[Angus MacPhail]]
+* Photographie : [[Robert Burks]]
+* Montage : [[George Tomasini]]
+* Musique : [[Bernard Herrmann]]
+* Direction artistique : [[Paul Sylbert]]
+* Décors : [[William L. Kuehl]]
+* Producteurs : [[Herbert Coleman]] producteur associé et [[Alfred Hitchcock]] (non crédité)
+* Société de production : [[Warner Bros. Pictures]]
+* Pays de production : {{États-Unis}}
+* Budget : {{nombre|1200000}} [[dollar américain|$]]
+* Format : 1.85:1 - Noir et blanc - Son : Mono (RCA Sound Recording)
+* Genre : [[Drame (cinéma)|Drame]], [[Film noir]]
+* Durée : 105 minutes
+* Dates de sortie :
+** [[États-Unis]] : {{date|22|décembre|1956|au cinéma}} (première à [[New York]]), {{date|26|janvier|1957|au cinéma}} (sortie nationale)
+** [[France]] : {{date|1|mai|1957|au cinéma}}
+* Tout public
+* Affiches : [[Bill Gold]] (États-Unis), [[Macario Gómez Quibus]] (Espagne), [[Jean Mascii]], [[Jouineau Bourduge]] (France)
+
+== Distribution ==
+[[Fichier:Alfred Hitchcock's The Wrong Man trailer 02.png|thumb|upright=1.33|Les yeux d'[[Henry Fonda]] (vers le {{1er|tiers}} du film).]]
+* [[Henry Fonda]] <small>(VF : [[René Arrieu]])</small> : Christopher Emmanuel ''Manny'' Balestrero
+* [[Vera Miles]] <small>(VF : [[Nelly Benedetti]])</small> : Rose Balestrero
+* [[Anthony Quayle]] <small>(VF : [[Claude Bertrand (acteur)|Claude Bertrand]])</small> : l'avocat Frank O’Connor
+* [[Harold J. Stone]] <small>(VF : [[Pierre Leproux]])</small> : ''Detective lieutenant'' Bowers
+* [[Charles Cooper (acteur)|Charles Cooper]] <small>(VF : [[Jacques Thébault]])</small> : ''Detective'' Matthews
+* [[John Heldabrand]] <small>(VF : [[Roger Rudel]])</small> : le procureur Tomasini
+* [[Esther Minciotti]] <small>(VF : [[Marie Francey]])</small> : la mère de Manny Balestrero
+* [[Doreen Lang]] <small>(VF : [[Lita Recio]])</small> : Ann James, témoin
+* [[Laurinda Barrett]] <small>(VF : [[Jacqueline Ferrière]])</small> : Constance Willis, témoin
+* [[Norma Connolly]] <small>(VF : [[Nadine Alari]])</small> : Betty Todd, témoin
+* [[Nehemiah Persoff]] <small>(VF : [[Michel Gudin]])</small> : Gene Conforti, le beau-frère de Manny
+* [[Lola D'Annunzio]] : Olga Conforti, la sœur de Manny
+* [[Werner Klemperer]] : Docteur Bannay, psychiatre
+* [[Kippy Campbell]] <small>(VF : [[Linette Lemercier]])</small> : Robert Balestrero (fils)
+* [[Robert Essen]] : Gregory Balestrero (fils)
+* [[Richard Robbins (acteur)|Richard Robbins]] <small>(VF : [[William Sabatier]])</small> : Daniel, le vrai coupable
+* [[Dayton Lummis]] <small>(VF : Gérard Férat)</small> : le juge Groat
+* [[Peggy Webber]] : Miss Dennerly, la guichetière du bureau des assurances
+;Actrices non créditées
+* [[Claudia Bryar]] : une cliente du bureau des assurances
+* [[Penny Santon]] : la voisine espagnole
+
+== Manny Balestrero ==
+Le film ''Le Faux Coupable'' est inspiré d'une histoire réelle vécue par le musicien Manny Balestrero (1909-1998) en janvier-{{date-|février 1953}}, qui travaillait à l'époque au [[Stork Club]]. Comme raconté dans le film, lui, sa femme Rose (1910-1982) et les deux enfants sont partis se reconstruire en Floride. Rose y est décédée à l'âge de 72 ans, en conservant des séquelles de sa dépression. Manny a fini ses jours en [[Caroline du Nord]].
+
+=== Le Stork Club ===
+Durant, entre autres, le générique d'ouverture du film, on voit des ballons retenus au plafond du club. Cela fait référence aux « ''Balloon Night'' » du dimanche soir. Le Stork Club était un lieu huppé de New York qui ouvrit ses portes en 1929 et fut fermé en 1965. Des personnalités issues du monde du spectacle et de la politique fréquentaient cet établissement : c'est là notamment que [[Grace Kelly]] dévoila son projet de mariage avec le prince [[Rainier III de Monaco |Rainier]] de [[Monaco]].
+
+== À propos du film ==
+{{Anecdotes|date=juillet 2022}}
+[[Fichier:Alfred Hitchcock's The Wrong Man trailer 01.png|vignette|upright=1.2| Hitchcock narrateur dans la scène d'ouverture.]]
+* Le réalisateur a tenu à tourner le film sur les lieux mêmes du drame, dont [[Jackson Heights (Queens)]], et le [[Stork Club]].
+* Dans ce film, [[Alfred Hitchcock]] ne fait pas son [[Caméos d'Hitchcock|caméo]] habituel, bien qu'ayant tourné une scène où il apparaissait brièvement dans un restaurant. Il « apparaît », à contre jour, comme narrateur au tout début du film : c'est le seul de ses films où l'on peut entendre sa voix.
+* Le film repose en partie sur l'hypothèse d'un [[sosie]], d'un double : thème central de l'épisode ''The Case of Mr. Pelham'' ([[Alfred Hitchcock présente (série télévisée, 1955)|''Alfred Hitchcock présente'']], épisode 10, 1955, TV), il est également au cœur de ''[[Sueurs froides]]'' (1958).
+* Boudé à sa sortie par la critique et le public américains<ref>Au contraire d'aujourd'hui, où la critique universitaire américaine voit même dans ce film une illustration de la théorie du [[bouc-émissaire]] développée par [[René Girard (philosophe)|René Girard]] : lire l'analyse détaillée du philosophe David Humbert, {{en}} [http://garydavidstratton.com/2012/11/27/hitchcock-and-the-scapegoat-rene-girard-violence-and-victimization-in-the-wrong-man/#_ftn1 « Hitchcock and the Scapegoat: René Girard, Violence and Victimization in ''The Wrong Man'' »], publiée sur le webzine ''Two Handed Warriors'' sur le site ''garydavidstratton.com'', Johnson University (ed.), Knoxville (Floride), 27 novembre 2012.</ref>, ce film fut au contraire très apprécié en Europe : il eut par exemple un impact décisif sur la carrière de [[Jean-Luc Godard]] en tant que critique aux ''[[Cahiers du cinéma]]''<ref>Jean-Luc Godard, ''Les Années Cahiers 1950-1959'', Paris, Flammarion, 2007.</ref> qui y vit « la plus incroyable des aventures parce que justement nourrie par une approche documentaire des plus parfaites ». [[Pascal Bonitzer]] parle de ce film comme de l'exemple extrême de l'[[hyperréalisme]] d'Hitchcock, qui, associé à [[Robert Burks]], a souhaité consulter et associer durant le mois que dura la partie tournée dans l’[[État de New York]], les véritables témoins du drame : non seulement des membres de la famille Balestrero, mais aussi le couple propriétaire du magasin d'alcools (c'est le vrai magasin), des policiers (scènes tournées dans les locaux même du [[NYPD]]), et les propriétaires de la pension où les Balestrero avaient passé leurs vacances, même si l'ensemble des rôles sont incarnés par de véritables acteurs : toutefois, Tomasini s'appelle ainsi (du nom du monteur d'Hitchcock !) car le véritable procureur s'opposa à ce que son nom soit mentionné au générique, au contraire de l'avocat O'Connor<ref>Bill Krohn, ''Alfred Hitchcock au travail'', Paris, Cahiers du cinéma, 1999, {{p.|180}}.</ref>.
+* De ce film, Hitchcock dira « Je filme des innocents dans un monde immoral ».
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Autres projets | commons = Category:The Wrong Man (film)}}
+{{liens}}
+
+{{Palette|Alfred Hitchcock}}
+
+{{Portail|cinéma américain|années 1950|Time Warner}}
+
+{{DEFAULTSORT:Faux Coupable, Le}}
+[[Catégorie:Film américain sorti en 1956]]
+[[Catégorie:Film dramatique américain]]
+[[Catégorie:Film de procès américain]]
+[[Catégorie:Film américain en noir et blanc]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film de Warner Bros.]]
+[[Catégorie:Film avec une musique composée par Bernard Herrmann]]
+[[Catégorie:Film sur la famille]]
+[[Catégorie:Film en anglais américain]]

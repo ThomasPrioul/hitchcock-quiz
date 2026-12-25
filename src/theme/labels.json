@@ -1,0 +1,13 @@
+{
+  "app": {
+    "title": "Hitchcock",
+    "short_name": "Hitchcock",
+    "description": "Un quiz en français sur les films et la vie d’Alfred Hitchcock.",
+    "brand_name": "Le Maître du suspense",
+    "brand_tagline": "Un quiz sur Alfred Hitchcock"
+  },
+  "home": {
+    "title": "Connaissez-vous Alfred Hitchcock ?",
+    "intro": "Titres, acteurs, intrigues et coulisses : choisissez un thème pour commencer. Dénouements et Toutes les questions révèlent la fin de certains films."
+  }
+}

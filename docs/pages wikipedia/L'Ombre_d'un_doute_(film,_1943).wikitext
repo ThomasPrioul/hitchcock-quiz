@@ -1,0 +1,137 @@
+{{Autre4|le film original d'Alfred Hitchcock|le remake|Shadow of a Doubt (téléfilm)}}
+{{Confusion|L'Ombre d'un doute (émission de télévision)|L'Ombre du doute (film, 1935)|L'Ombre du doute}}
+{{Infobox Cinéma (film)
+| titre           = L'Ombre d'un doute
+| image           = Shadow of a Doubt (1942 poster - Style C).jpg
+| upright         = 1.33
+| légende         = Affiche du film.
+| titre québécois = 
+| titre original  = {{lang|en|Shadow of a Doubt}}
+| réalisation     = [[Alfred Hitchcock]]
+| scénario        = [[Gordon McDonell]] (histoire)<br />[[Thornton Wilder]]<br />[[Sally Benson]]<br />[[Alma Reville]]
+| acteur          = [[Teresa Wright]]<br />[[Joseph Cotten]]<br />[[Macdonald Carey]]<br />[[Hume Cronyn]]
+| production      = [[Universal Pictures]]
+| pays            = {{États-Unis}}
+| genre           = [[Suspense]]<br>[[thriller (genre)|Thriller]]
+| durée           = {{nombre|104|minutes}}
+| année de sortie = 1943
+}}
+
+'''''L'Ombre d'un doute''''' (''{{lang|en|Shadow of a Doubt}}'') est un [[cinéma américain|film américain]] en [[noir et blanc]] réalisé par [[Alfred Hitchcock]], sorti en [[1943 au cinéma|1943]].
+
+Il est inscrit depuis [[1991]] au [[National Film Registry]] pour être conservé à la [[bibliothèque du Congrès]] des États-Unis pour tous les temps en raison de son {{Citation|importance culturelle, historique ou esthétique}}<ref>{{lien web|url=https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing|langue=en|titre=Liste du National Film Registry|consulté le=23 mars 2016}}</ref>.
+
+== Synopsis ==
+
+Surveillé par le FBI, Charlie Oakley leur échappe après s'être caché dans une chambre meublée à Philadelphie. Tentant de trouver un refuge, il arrive par train à [[Santa Rosa (Californie)|Santa Rosa]] ([[Californie]]), sous prétexte de rendre visite à sa sœur Emma, son mari et ses trois enfants dont sa nièce, qui porte le même prénom que lui, et qui lui voue une profonde admiration. L'oncle apporte des cadeaux à tout le monde et est très aimé. Cependant, l'oncle cache quelque chose de très inquiétant. Les deux policiers du FBI le retrouvent en le suivant de Philadelphie, et sous prétexte de faire une séance photo dans la maison où l'oncle Charlie est hébergé, sont à la recherche d'informations importantes concernant le mystérieux invité. 
+
+Il est en fait recherché pour le meurtre de riches veuves donr il aurait volé l'héritage, mais quand la nouvelle arrive que dans le nord-est un autre suspect a été capturé (ou plutôt, mort accidentellement alors qu'il fuyait), l'affaire est apparemment résolue. Pas pour sa nièce, cependant, qui a trouvé des indices impliquant qu'il est le tueur. L'oncle tente de la tuer trois fois (en découpant une marche d'escalier, l'enfermant dans le garage avec le moteur en marche et tentant finalement de la jeter hors dun train en marche), mais à la fin ce sera elle, se défendant, qui fera tomber son oncle du train, entrainant sa mort. Elle pourra vivre son histoire d'amour avec l'un des deux policiers, tandis que les conventions locales sont sauvées du scandale, puisque l'oncle est veillé par la population dans un enterrement solennel, totalement inconscient du fait qu'il était le véritable meurtrier des veuves (sauf Charlie, la seule à connaître la vérité).
+
+== Fiche technique ==
+[[Fichier:Teresa Wright and Joseph Cotten in Shadow of a Doubt trailer.png|thumb|[[Teresa Wright]] et [[Joseph Cotten]] dans une scène du film.]]
+* Titre : ''L'Ombre d'un doute''
+* Titre original : ''{{lang|en|Shadow of a Doubt}}''
+* Réalisation : [[Alfred Hitchcock]]
+* Scénario : [[Thornton Wilder]], [[Sally Benson]] et [[Alma Reville]] d'après une histoire originale de [[Gordon McDonell]]
+* Producteurs : {{Lien|langue=en|trad=Jack H. Skirball|fr=Jack H. Skirball}} et Alfred Hitchcock (non crédité)
+* Photographie : [[Joseph Valentine]]
+* Son : [[Bernard B. Brown]]
+* [[Directeur artistique]] : [[John B. Goodman]] assisté de [[Robert F. Boyle]] et {{Lien|langue=en|trad=Edward Ray Robinson|fr=Edward Ray Robinson}}
+* Décors : [[Russell A. Gausman]]
+* Costumes : [[Vera West]] et [[Adrian (costumier)|Adrian]] pour les costumes de [[Teresa Wright]]
+* Musique : [[Dimitri Tiomkin]] ([[Franz Lehar]] pour le thème de ''[[La Veuve joyeuse]]''<ref>{{lien web|url=https://goldenglobes.com/articles/restored-hfpa-shadow-doubt-1943/|titre=Restored by HFPA: “Shadow of a Doubt” (1943)|date=30 janvier 2023|auteur=Meher Tatna|langue=en}}</ref>)
+* Direction musicale : [[Charles Previn]]
+* Montage : [[Milton Carruth]]
+* Effets visuels : [[John P. Fulton]]
+* Sociétés de production : [[Skirball Productions]] (non crédité) et [[Universal Pictures]]
+* Société de distribution : [[Universal Pictures]]
+* Format : [[noir et blanc]] - [[Format d'image|1,37:1]] - mono (Western Electric Recording) - {{Unité|35|mm}}
+* Pays de production : États-Unis
+* Genre : [[suspense]], [[thriller (genre)|thriller]]
+* Langue : [[anglais]]
+* Durée : {{nombre|104|minutes}}
+* Dates de sortie :
+** [[États-Unis]] : {{date|12|janvier|1943|au cinéma}} (première à [[New York]])
+** [[États-Unis]] : {{date|15|janvier|1943|au cinéma}} (sortie nationale)
+** [[Belgique]] : {{date|15|juin|1945|au cinéma}}
+** [[France]] : {{date|26|septembre|1945|au cinéma}}
+* Affiche : [[Boris Grinsson]] ([[France]])
+
+== Distribution ==
+[[Fichier:Teresa-Wright-1942-1.jpg|vignette|[[Teresa Wright]].]]
+<small>'''Légende''' : {{1er|doublage}} (1945<ref>{{Lien web|langue=en|url=https://www.imdb.com/title/tt0036342/releaseinfo|titre=Dates de sortie|site=[[Internet Movie Database|IMDb.com]]}}.</ref>) ; {{2e}} doublage<!--SOURCE NON ADMISSIBLE (FORUM), À SUBSTITUER : {{Lien web|url=https://doublagefrancophone.lebonforum.com/t2807-l-ombre-d-un-doute-alfred-hitchcock-1943|titre=''L'Ombre d'un doute''|site=Doublagefrancophone.com}}.</ref>--> ([[années 1980]]) ; ''{{3e|doublage}}<ref>{{Lien web|url=https://www.rsdoublage.com/film-12923-L'ombre-d'un-doute.html|titre=''L'Ombre d'un doute''|site=RS Doublage}}.</ref>'' (2012).</small>
+{{colonnes|taille=24|
+* [[Teresa Wright]] <small>(VF : [[Catherine Lafond]])</small> : Charlotte Newton, surnommée Charlie
+* [[Joseph Cotten]] <small>(VF : [[François Leccia]] / ''[[Damien Boisseau]]'')</small> : Charlie Oakley, dit {{cita|oncle Charlie}}
+* [[Macdonald Carey]] <small>(VF : [[Nicolas Marié]] »)</small> : l'inspecteur Jack Graham
+* [[Henry Travers]] <small>(VF : [[Henri Labussière]])</small> : Joseph Newton
+* [[Patricia Collinge]] <small>(VF : [[Martine Sarcey]])</small> : Emma Newton
+* [[Hume Cronyn]] <small>(VF : [[Julien Thomast]])</small> : Herbie Hawkins
+* [[Wallace Ford]] <small>(VF : [[Edmond Bernard]])</small> : l'inspecteur Fred Saunders
+* {{Lien|langue=en|trad=Edna May Wonacott|fr=Edna May Wonacott}} : Ann Newton
+* {{Lien|langue=en|trad=Charles Bates (actor)|fr=Charles Bates}} : Roger Newton
+* [[Irving Bacon]] : le chef de gare
+* [[Clarence Muse]] : le bagagiste du train
+* [[Janet Shaw]] : Louise Finch
+* Estelle Jewell : Catherine
+
+; Acteurs non crédités :
+* [[Virginia Brissac]] : {{Mme}} Phillips
+* [[Frances Carson]] <small>(VF : [[Jeanine Freson]])</small> : {{Mme}} Potter
+* Earle S. Dewey : {{M.}} Norton, l'agent de la circulation
+* [[Sarah Edwards (actrice)|Sarah Edwards]] <small>(VF : [[Francette Vernillat]])</small> : l'épouse du docteur dans le train
+* [[Edward Fielding]] : le docteur dans le train
+* [[Vaughan Glaser]] : {{Dr}} Phillips
+* {{Lien|langue=en|trad=Ruth Lee|fr=Ruth Lee}} : {{Mme}} MacCurdy
+* [[Eily Malyon]] : {{Mme}} Cochran, la bibliothécaire
+* [[Shirley Mills]] : Shirley
+* {{Lien|langue=en|trad=Constance Purdy|fr=Constance Purdy}} : {{Mme}} Martin, la logeuse de l'oncle Charlie
+* {{Lien|langue=en|trad=Isabel Randolph|fr=Isabel Randolph}} : {{Mme}} Green
+* [[Grandon Rhodes]] : le révérend MacCurdy
+* [[Edwin Stanley]] : {{M.}} Green, le directeur de la banque
+* {{Lien|langue=en|trad=Minerva Urecal|fr=Minerva Urecal}} : {{Mme}} Henderson, la receveuse des postes
+* [[Alfred Hitchcock]] : un homme jouant aux cartes dans le train
+}}
+: {{Source RS Doublage}}
+
+== Autour du film ==
+* [[Alfred Hitchcock]] voulait que [[William Powell]] joue l'oncle Charlie, mais la [[Metro-Goldwyn-Mayer|MGM]] refusa de prêter l'acteur pour ce film. Le rôle est alors allé à [[Joseph Cotten]]. Pour la jeune Charlie, il aurait voulu [[Joan Fontaine]] ou [[Olivia de Havilland]] mais elles n'étaient pas disponibles.
+* Le film est basé sur une histoire originale inspirée par le parcours du [[tueur en série]] américain [[Earle Nelson]].
+* [[Universal Pictures|Universal]] a produit un [[remake]] en [[1958 au cinéma|1958]], ''{{Lien|langue=en|trad=Step Down to Terror|fr=Step Down to Terror}}'', réalisé par [[Harry Keller]].
+* [[Caméo]] : [[Alfred Hitchcock]] apparaît à la {{16e|minute}}, dans le train pour Santa Rosa, de dos, jouant aux cartes.
+
+== Récompenses et nominations ==
+* 1991 : National Film Preservation Board, USA (National Film Registry)
+* [[Gordon McDonell]] a été nommé à l'[[Oscar de la meilleure histoire originale]] en [[1944 au cinéma|1944]].
+
+== Commentaires ==
+* À propos de Charlie Oakley, l'oncle meurtrier, Hitchcock a déclaré :
+:« C'est un assassin idéaliste. Il fait partie de ces tueurs qui sentent en eux une mission de destruction. Peut-être les veuves méritaient-elles ce qui leur est arrivé, mais ça n'était pas son boulot de le faire. Un jugement moral est porté dans le film, n'est-ce pas, puisque Cotten est détruit à la fin, même accidentellement, par sa nièce ? Cela revient à dire que tous les [[Méchant (fiction)|méchants]] ne sont pas noirs et que tous les héros ne sont pas blancs. Il y a des gris partout. L'oncle Charlie aimait beaucoup sa nièce mais toutefois pas autant qu'elle l'aimait. Mais elle a dû le détruire car n'oublions pas qu'[[Oscar Wilde]] a dit : « On tue ce que l'on aime. » »
+::Citation d'Hitchcock dans ''Le Cinéma selon Hitchcock'', de [[François Truffaut]], [[Éditions Robert Laffont|Robert Laffont]], [[1966 au cinéma|1966]]
+* Une scène revient plusieurs fois, parfois en surimpression : des dames mûres en robe du soir dansent sur l'air de la [[valse]] ''Heure exquise'' (de ''[[La Veuve joyeuse (opérette)|La Veuve joyeuse]]'') avec des hommes en habit.
+* Hitchcock avait pour habitude de dire que ''L'Ombre d'un doute'' était, parmi tous ses films, son préféré<ref>[https://www.franceinter.fr/emission-hitchcock-truffaut-secrets-de-fabrication-le-film-prefere France Inter]</ref>.
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* Christian Viviani, « Un auteur sans l'ombre d'un doute », ''[[Positif (revue)|Positif]] {{numéro|677-678}}'', [[Institut Lumière]]-[[Actes Sud]], Paris, {{date||août|2017}}, {{page|160-161}}, {{ISSN|0048-4911}}
+
+=== Liens externes ===
+{{Autres projets|commons=Category:Shadow of a Doubt (film)}}
+{{Liens}}
+* [https://www.rayonpolar.com/Films/hitchcock_affiche.php?numero=35 Ebauche d'analyse Extrait Apparition]
+
+{{Palette|Alfred Hitchcock}}
+{{Portail|cinéma américain|années 1940}}
+
+{{CLEDETRI:Ombre d'un doute, l'}}
+[[Catégorie:Film américain sorti en 1943]]
+[[Catégorie:Film noir américain]]
+[[Catégorie:Film réalisé par Alfred Hitchcock]]
+[[Catégorie:Film mettant en scène un tueur en série]]
+[[Catégorie:Film américain en noir et blanc]]
+[[Catégorie:Film d'Universal Pictures]]
+[[Catégorie:Film inscrit au National Film Registry]]
+[[Catégorie:Film en anglais]]
