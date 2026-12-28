@@ -71,6 +71,7 @@ def generated_questions(entries: Iterable[Entry], labels: dict) -> list[dict]:
                 "answer": answer,
                 "explanation": labels[kind]["explanation"].format(**fields),
                 "context": context,
+                **({"context_before_answer": film.title} if normal(film.title) != normal(answer) else {}),
                 "sources": [source_for(entry, answer)],
             })
         for index, actor in enumerate(film.actors[1:], start=1):
@@ -159,6 +160,10 @@ def authored_questions(entries: dict[str, Entry], content_dir: Path) -> list[dic
                     raise ValueError(f"{path.name} · {label} : extrait justificatif requis")
                 entry = entries[key]
                 question["context"] = f"{entry.title} ({entry.film.year})" if entry.film else entry.title
+                answer = question.get("answer")
+                answers = answer if isinstance(answer, list) else [answer]
+                if all(isinstance(answer, str) and normal(entry.title) != normal(answer) for answer in answers):
+                    question["context_before_answer"] = entry.title
                 question["sources"] = [source_for(entry, evidence)]
                 questions.append(question)
     return questions

@@ -62,6 +62,11 @@ class HitchcockQuizTests(unittest.TestCase):
             questions["acteurs-la-corde"]["question"],
             "Qui joue le rôle principal dans « La Corde » ?",
         )
+        self.assertEqual(questions["genres-la-corde"]["context_before_answer"], "La Corde")
+        self.assertNotIn("context_before_answer", questions["fr-la-corde"])
+        self.assertEqual(questions["psychose-identite-marion"]["context_before_answer"], "Psychose")
+        self.assertTrue((self.dist / "badges.css").is_file())
+        self.assertIn('href="./badges.css"', (self.dist / "index.html").read_text("utf-8"))
         self.assertEqual(questions["hitchcock-intertitres"]["answer"], "Auteur et graphiste d’intertitres")
         self.assertEqual(questions["hitchcock-jardin-du-plaisir"]["answer"], "Le Jardin du plaisir")
         self.assertEqual(questions["hitchcock-murnau"]["answer"], "Friedrich Wilhelm Murnau")
